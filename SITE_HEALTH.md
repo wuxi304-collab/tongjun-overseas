@@ -23,3 +23,9 @@ Date: 2026-09-08
 - Production RFQ delivery: server-side mail (`RFQ_MAIL_TRANSPORT` / `RFQ_MAIL_TO` / `RFQ_MAIL_FROM`); the former webhook hop was retired
 - Vercel production binding: not established / not asserted
 - Screenshot-level browser QA: NOT completed
+
+
+## R15.26 multilingual candidate (2026-12-14)
+
+- Adds Chinese, Korean, Japanese and German for seven core routes; see RELEASE_R15_26_I18N.md.
+- www migration pending ICP approval and cutover checks; production remains on the previous release.
