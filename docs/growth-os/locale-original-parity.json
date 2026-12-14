@@ -1,0 +1,212 @@
+{
+  "test": "original-release-parity",
+  "baseline_commit": "652ac28f6ef36dad5821694a76f6ca401ee1bb5b",
+  "candidate_commit": "64976878e9dca548839850e2b70e76c8e6199fcf",
+  "status": "PASS",
+  "english_bodies_unchanged_excluding_language_switch_and_canonical_origin": [
+    {
+      "file": "404.html",
+      "normalized_body_sha256": "b993c1a71d6f0f9024f67153e0fdf8043cab0d9460731283e4024f398e4eacd0"
+    },
+    {
+      "file": "about.html",
+      "normalized_body_sha256": "1cbb292301b7c982da1d6987dfe7754ec611e2caeb439396bf8b947b26155dee"
+    },
+    {
+      "file": "alloy-625-china.html",
+      "normalized_body_sha256": "bf35876ea85967bb3d86b116f1c902ae87512df2e6fcbc69ab3f3b5d3c244d9e"
+    },
+    {
+      "file": "alloy-825-china.html",
+      "normalized_body_sha256": "45e1fc42b109d1f59831634f5964995e0fafd9d8ddde9819360cc88d7b9326f3"
+    },
+    {
+      "file": "alloy-c276-china.html",
+      "normalized_body_sha256": "126c3ae6ca00d7d7095486959922ed7ff58dee185582eabf545bca4afa564977"
+    },
+    {
+      "file": "alloys.html",
+      "normalized_body_sha256": "917e5ac89e0a3f43abe4a7eba0e4305fd5a212c6ecfbd21951c811892ae7eb29"
+    },
+    {
+      "file": "capabilities.html",
+      "normalized_body_sha256": "1a5de38e9cb8d16e3c91a69749ea8277040489e8f65cd71c23eaeaff9112434b"
+    },
+    {
+      "file": "distribution-supply-desk.html",
+      "normalized_body_sha256": "0d04684ac741d8c38ce7ac584f8db66888130188419b377c5eb77bd29f5ba909"
+    },
+    {
+      "file": "document-center.html",
+      "normalized_body_sha256": "fc0c55a8409e628bf6680f7b30d178a79e9a22574d1c6a310f16714c9938fe5a"
+    },
+    {
+      "file": "extra-wide-stainless-plate-china.html",
+      "normalized_body_sha256": "560598410a362b3f8509e315094370d199af9bcce29b701e72c3f9229431ab92"
+    },
+    {
+      "file": "heavy-plate-pressure-equipment.html",
+      "normalized_body_sha256": "2b11c36535d8118fe85ebbf19f74510dc1efb42bb57ef5f5f14fb8bdda758fee"
+    },
+    {
+      "file": "heavy-plate.html",
+      "normalized_body_sha256": "cb2f6cb1f885d63891a5aba3c19a3db9a2251782482bec463635d892d2be7919"
+    },
+    {
+      "file": "index.html",
+      "normalized_body_sha256": "9146d8a5b6ec717c2d3634a8408f57f9284a7a142fe2cf0e5d8f63a514cd9f2b"
+    },
+    {
+      "file": "industries.html",
+      "normalized_body_sha256": "267a46e8a7aaf3e9460c2b7feab37dfd881f9038a76b97a6cf122b5b6109d8f1"
+    },
+    {
+      "file": "invar-36-china.html",
+      "normalized_body_sha256": "b798e31ae003f51349d8eebb8d1203557e753afd08e24481e49175196601abd2"
+    },
+    {
+      "file": "invar-36.html",
+      "normalized_body_sha256": "ca949f5fe3044c828dbd174aff4ba2aea03bb62ddf7154aab96ebcb1af8d30a4"
+    },
+    {
+      "file": "invar-aerospace-tooling.html",
+      "normalized_body_sha256": "87a28b65a2cda976f22a4fd76fc63597406c38764f2ae87495fdcab3fd34dda0"
+    },
+    {
+      "file": "invar-lng.html",
+      "normalized_body_sha256": "92ecaefa2e0afe5bd1f035f89218010170a4de274a5e2b5f829587a4f60fbdb2"
+    },
+    {
+      "file": "material-compare.html",
+      "normalized_body_sha256": "62146b631638136e91348ddc1491bc4b26efd58e0d2246f411f673a898167150"
+    },
+    {
+      "file": "materials.html",
+      "normalized_body_sha256": "b41aec7152eb811ee7b6828e4f2403d837af0b953e8acc9e499367eaad20e14c"
+    },
+    {
+      "file": "nickel-alloys.html",
+      "normalized_body_sha256": "8c500e46926fcfc2166d9148ca3f23b96f50e5f496ec928552aa613885831257"
+    },
+    {
+      "file": "nickel-process-equipment.html",
+      "normalized_body_sha256": "de10884fa521c574ef1e516d1ce03f995caccbf9e805d52cc4289ba4a4d17801"
+    },
+    {
+      "file": "precision-stainless-strip-china.html",
+      "normalized_body_sha256": "1c5c9048a4d39f0b2af6c88f43b0323ccb85093c2241bdcf8ec5aca8406ea98d"
+    },
+    {
+      "file": "precision-strip-bellows.html",
+      "normalized_body_sha256": "7bf35d4fcc43a9a5d7c4678d71bd753e29f00749060fe7db7ea54ba03626e353"
+    },
+    {
+      "file": "precision-strip.html",
+      "normalized_body_sha256": "e924897a760474928a06feaa7173a60e369708d9ff1a0fe38bf52a440537df1c"
+    },
+    {
+      "file": "privacy.html",
+      "normalized_body_sha256": "dc91def86d2f15d629fa2018a76c333f92eb6a205690f2e1a424cd24afbe94de"
+    },
+    {
+      "file": "problem-order.html",
+      "normalized_body_sha256": "ff632fac4f6ebabb34d9c375ef67ec978aea9e6382476a01069ad2bb74f684ca"
+    },
+    {
+      "file": "product-forms.html",
+      "normalized_body_sha256": "780fb0bcbb6ab73150fadfa21c0e592b29c876aa554c2dd4ee2842b39dd04cd7"
+    },
+    {
+      "file": "products.html",
+      "normalized_body_sha256": "6f130dece6ed88141ba699ba6b9b09248550fe14dc530b3c9b7d8b6bab34f411"
+    },
+    {
+      "file": "quality.html",
+      "normalized_body_sha256": "ace5e00d6c3b742d7e5358eb84e8338e266075a37aad6fb212e259df2409e581"
+    },
+    {
+      "file": "resource-invar-lng-vs-tooling.html",
+      "normalized_body_sha256": "a573d688bb5f173d0a916981dc0ccc410d341fa660dd0e003ddc33550a18bbb8"
+    },
+    {
+      "file": "resource-precision-strip-buyers-guide.html",
+      "normalized_body_sha256": "ce3897828a71bf160f8eb1fc9f0d41a347610fde114e5ae3442909b1b1a624d8"
+    },
+    {
+      "file": "resource-qualify-china-special-metals.html",
+      "normalized_body_sha256": "764cc8dd5bea82148353e80436a98a3a2b5f175672903a155cc35add92c28406"
+    },
+    {
+      "file": "resources.html",
+      "normalized_body_sha256": "4421a49bfaa1249f1d03a0c0c1568d35642d418455e6763f7e643be997a7883c"
+    },
+    {
+      "file": "rfq.html",
+      "normalized_body_sha256": "ab397e5244599f547c7d0a161b5db1578fcaba98b40f836008ab9d31a187caf4"
+    },
+    {
+      "file": "standards-matrix.html",
+      "normalized_body_sha256": "2f14bb983cfb637bd08cea0322f1228b73990056a9ff8baf5524afd3a821f278"
+    },
+    {
+      "file": "standards.html",
+      "normalized_body_sha256": "41f70aae7c73db78daaab2f6e1e9d899d60ac40b81fd212cf6bee85189c32c94"
+    },
+    {
+      "file": "super-duplex-2507-plate-china.html",
+      "normalized_body_sha256": "367b676ba9bdc3bced0d07ea280e5bd90a86c3752bc66840ff431f165b3b876c"
+    },
+    {
+      "file": "supply-route.html",
+      "normalized_body_sha256": "373f85dfeb75fa9755547a59da57c222d3b0f3ba259f5a9f6762408bf595d93c"
+    },
+    {
+      "file": "technical-alloy-625.html",
+      "normalized_body_sha256": "cecc231ff6646640c139f21b550df15c2449bbc9b1f8080ce566e5d34beb9ef4"
+    },
+    {
+      "file": "technical-alloy-718.html",
+      "normalized_body_sha256": "94257fc78e871b7811a939977e759b7a9e79fca66f26b8fc1a879bdde90e4d0f"
+    },
+    {
+      "file": "technical-alloy-825.html",
+      "normalized_body_sha256": "909db31ffe9b280596457cfccc28bbdf5307c08dc00722dc71ce1f1a54071c5d"
+    },
+    {
+      "file": "technical-alloy-c276.html",
+      "normalized_body_sha256": "a36478713182d66ccd4c2b91de6d7db394d9bc1b82f6b25f67a69b82f7cd1b93"
+    },
+    {
+      "file": "technical-data.html",
+      "normalized_body_sha256": "dfd6c3e2831c45bd5a2a4f9485cd15780c7ef429853fa84baf76e9632910ac38"
+    },
+    {
+      "file": "technical-invar-36.html",
+      "normalized_body_sha256": "702a06752c44ec00031f75f79e6822697bf7a4a91bb5f1ba843d3c6851f603c5"
+    },
+    {
+      "file": "technical-super-duplex-2507.html",
+      "normalized_body_sha256": "cfdf1c5d5f4ee3a85cc5110236961cfba9d3431890a66939722d96cbbfa43c74"
+    },
+    {
+      "file": "terms.html",
+      "normalized_body_sha256": "6216a5424d70d4bf33406402fd5e01f17a9cd1fc911ac59c0186d84f4fddfc63"
+    },
+    {
+      "file": "thank-you.html",
+      "normalized_body_sha256": "b0e2fb13849acda44bb9e1d3ce9724d2a647e950ed009d81321b5497fb9dce0d"
+    },
+    {
+      "file": "titanium-heat-exchangers.html",
+      "normalized_body_sha256": "8ac7dcc99fee82cfaef6aaecc6b322c112c39e46c237ccb6643cd975945ccf55"
+    },
+    {
+      "file": "titanium-zirconium.html",
+      "normalized_body_sha256": "7d59cd9e0534d4cd1b6d9d29df733aeb818c62a8acc60c7ffb2f1044e65d9a12"
+    }
+  ],
+  "original_sitemap_urls_exact_path_order": 46,
+  "original_site_js_byte_identical": true,
+  "site_js_sha256": "8ab0143f40799aa4a92cd2c3a3fb826944488de63ec9ae34b0808a73fb722554",
+  "scope": "Built static output; no form submission or production checks"
+}
