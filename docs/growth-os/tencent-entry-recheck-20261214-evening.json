@@ -1,0 +1,150 @@
+{
+  "checked_at_utc": "2026-12-14T14:44:51.603106+00:00",
+  "method": "HEAD, public website only, no authentication or redirect following",
+  "records": [
+    {
+      "requested_city": "Shenzhen",
+      "hostname": "exoticalloycn.com",
+      "protocol": "HTTP",
+      "measurement": "https://api.globalping.io/v1/measurements/2q28Esk7xmSnaFGsI00021gUG",
+      "city": "Shenzhen",
+      "asn": 37963,
+      "ip": "122.51.221.165",
+      "status": 308,
+      "location": "https://exoticalloycn.com/",
+      "tls": null,
+      "error": null
+    },
+    {
+      "requested_city": "Shenzhen",
+      "hostname": "exoticalloycn.com",
+      "protocol": "HTTPS",
+      "measurement": "https://api.globalping.io/v1/measurements/2ehslP907jrNZhcyB00021gUG",
+      "city": "Shenzhen",
+      "asn": 17962,
+      "ip": "122.51.221.165",
+      "status": 200,
+      "location": null,
+      "tls": {
+        "authorized": true,
+        "protocol": "TLSv1.3",
+        "cipherName": "TLS_AES_256_GCM_SHA384",
+        "createdAt": "2026-12-14T01:46:21.000Z",
+        "expiresAt": "2027-03-14T01:46:20.000Z",
+        "issuer": {
+          "C": "US",
+          "O": "Let's Encrypt",
+          "CN": "YE2"
+        },
+        "subject": {
+          "CN": "exoticalloycn.com",
+          "alt": "DNS:exoticalloycn.com, DNS:www.exoticalloycn.com"
+        },
+        "keyType": "EC",
+        "keyBits": 256,
+        "serialNumber": "05:9F:84:40:41:AA:24:D9:E7:01:8E:44:F6:40:BC:A6:02:E0",
+        "fingerprint256": "59:A1:82:25:CC:F9:45:04:9B:4A:EC:8B:E8:03:9B:1E:57:8E:08:88:D3:7C:11:74:2A:3D:E0:A8:A7:B7:DD:C8",
+        "publicKey": "04:04:1E:52:10:FA:38:15:02:0B:F0:ED:9E:15:CB:CD:0F:58:24:BB:76:95:20:67:07:73:EF:A2:14:F0:5C:29:1C:B1:65:8C:12:2E:39:AC:6A:BF:A9:CD:BF:73:4E:45:7A:47:55:04:68:F8:78:BB:77:C0:61:59:89:62:FF:52:72"
+      },
+      "error": null
+    },
+    {
+      "requested_city": "Shenzhen",
+      "hostname": "www.exoticalloycn.com",
+      "protocol": "HTTP",
+      "measurement": "https://api.globalping.io/v1/measurements/2ORcj2W6IT2oN1UNn00021gUG",
+      "city": "Shenzhen",
+      "asn": 17962,
+      "ip": "122.51.221.165",
+      "status": null,
+      "location": null,
+      "tls": null,
+      "error": "Request timed out while establishing the TCP connection."
+    },
+    {
+      "requested_city": "Shenzhen",
+      "hostname": "www.exoticalloycn.com",
+      "protocol": "HTTPS",
+      "measurement": "https://api.globalping.io/v1/measurements/2CLfDmoHc2e6r1lXm00021gUG",
+      "city": "Shenzhen",
+      "asn": 17962,
+      "ip": "122.51.221.165",
+      "status": 308,
+      "location": "https://exoticalloycn.com/",
+      "tls": {
+        "authorized": true,
+        "protocol": "TLSv1.3",
+        "cipherName": "TLS_AES_256_GCM_SHA384",
+        "createdAt": "2026-12-14T01:46:21.000Z",
+        "expiresAt": "2027-03-14T01:46:20.000Z",
+        "issuer": {
+          "C": "US",
+          "O": "Let's Encrypt",
+          "CN": "YE2"
+        },
+        "subject": {
+          "CN": "exoticalloycn.com",
+          "alt": "DNS:exoticalloycn.com, DNS:www.exoticalloycn.com"
+        },
+        "keyType": "EC",
+        "keyBits": 256,
+        "serialNumber": "05:9F:84:40:41:AA:24:D9:E7:01:8E:44:F6:40:BC:A6:02:E0",
+        "fingerprint256": "59:A1:82:25:CC:F9:45:04:9B:4A:EC:8B:E8:03:9B:1E:57:8E:08:88:D3:7C:11:74:2A:3D:E0:A8:A7:B7:DD:C8",
+        "publicKey": "04:04:1E:52:10:FA:38:15:02:0B:F0:ED:9E:15:CB:CD:0F:58:24:BB:76:95:20:67:07:73:EF:A2:14:F0:5C:29:1C:B1:65:8C:12:2E:39:AC:6A:BF:A9:CD:BF:73:4E:45:7A:47:55:04:68:F8:78:BB:77:C0:61:59:89:62:FF:52:72"
+      },
+      "error": null
+    },
+    {
+      "requested_city": "Los Angeles",
+      "hostname": "exoticalloycn.com",
+      "protocol": "HTTP",
+      "measurement": "https://api.globalping.io/v1/measurements/2PgthD70Pq6Fyd5zB00021gUG",
+      "city": "Los Angeles",
+      "asn": 36352,
+      "ip": "122.51.221.165",
+      "status": 308,
+      "location": "https://exoticalloycn.com/",
+      "tls": null,
+      "error": null
+    },
+    {
+      "requested_city": "Los Angeles",
+      "hostname": "exoticalloycn.com",
+      "protocol": "HTTPS",
+      "measurement": "https://api.globalping.io/v1/measurements/2IoZM98OCg7CRIRzl00021gUG",
+      "city": "Los Angeles",
+      "asn": 36352,
+      "ip": "122.51.221.165",
+      "status": null,
+      "location": null,
+      "tls": null,
+      "error": "read ECONNRESET"
+    },
+    {
+      "requested_city": "Los Angeles",
+      "hostname": "www.exoticalloycn.com",
+      "protocol": "HTTP",
+      "measurement": "https://api.globalping.io/v1/measurements/27Z62fE8TjjDYycCS00021gUG",
+      "city": "Los Angeles",
+      "asn": 36352,
+      "ip": "122.51.221.165",
+      "status": 308,
+      "location": "https://exoticalloycn.com/",
+      "tls": null,
+      "error": null
+    },
+    {
+      "requested_city": "Los Angeles",
+      "hostname": "www.exoticalloycn.com",
+      "protocol": "HTTPS",
+      "measurement": "https://api.globalping.io/v1/measurements/2KYoc69Y70L8iXTwp00021gUG",
+      "city": "Los Angeles",
+      "asn": 36352,
+      "ip": "122.51.221.165",
+      "status": null,
+      "location": null,
+      "tls": null,
+      "error": "read ECONNRESET"
+    }
+  ]
+}
