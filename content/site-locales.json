@@ -69,7 +69,30 @@
         "交货状态、用途、产地限制及希望交期",
         "图纸及适用的检验、质保或验收要求"
       ]
-    ]
+    ],
+    "buyer_qa_title": "采购常见问题",
+    "buyer_qa": {
+      "heavy-plate": [
+        "非标厚板可以只报牌号和尺寸询价吗？",
+        "可以先启动核对，但不能只凭牌号和尺寸确认可供。请同时提供产品标准、交货状态、数量和公差；如需超声检测（UT），注明检测标准和验收等级。",
+        "先看英文厚板技术说明"
+      ],
+      "nickel-alloys": [
+        "知道 UNS 编号就能采购镍基合金吗？",
+        "UNS 编号用于识别合金，不等于产品标准。请同时说明是板、带、棒还是锻件，并注明适用产品标准、交货状态及检验文件要求。",
+        "先看英文镍基合金技术说明"
+      ],
+      "precision-strip": [
+        "精密带材询价，公称厚度之外还要确认什么？",
+        "至少明确厚宽公差、硬度或抗拉强度的验收范围，以及边部和毛刺要求。用于连续生产时，再约定卷重、卷绕方向和是否允许接头。",
+        "先看英文精密带材技术说明"
+      ],
+      "quality": [
+        "材料质保书由谁出具？",
+        "制造方出具材料质保书；同钧协调资料，核对炉号或批号、现品标识与相关文件的对应关系。是否接受由买方按订单要求确认。",
+        "先看英文质量追溯说明"
+      ]
+    }
   },
   "ko": {
     "prefix": "ko",
@@ -141,7 +164,30 @@
         "납품 상태·사용 환경·원산지 제한·희망 납기",
         "도면 및 검사 항목·성적서 요건"
       ]
-    ]
+    ],
+    "buyer_qa_title": "조달 실무 질문",
+    "buyer_qa": {
+      "heavy-plate": [
+        "비표준 후판은 강종과 치수만으로 조달 가능 여부를 판단할 수 있나요?",
+        "강종과 치수만으로는 공급 가능 여부를 확정할 수 없습니다. 제품 규격, 납품 상태, 수량과 치수 공차를 함께 알려주세요. 초음파 탐상(UT)이 필요하면 적용 규격과 합격 등급도 명시해 주세요.",
+        "후판 기술 안내(영문)"
+      ],
+      "nickel-alloys": [
+        "UNS 번호만으로 니켈 합금을 발주할 수 있나요?",
+        "UNS 번호는 합금 식별 번호이며 제품 규격을 대신하지 않습니다. 판·스트립·봉·단조품 중 필요한 형태, 제품 규격, 납품 상태 및 검사 서류 요건을 명시해 주세요.",
+        "니켈 합금 기술 안내(영문)"
+      ],
+      "precision-strip": [
+        "정밀 스트립에서 공칭 두께 외에 무엇을 확인해야 하나요?",
+        "두께·폭 공차, 경도 또는 인장강도 허용 범위, 가장자리와 버 요건을 명시해 주세요. 연속 생산용이라면 코일 중량, 권취 방향과 이음부 허용 여부도 확인합니다.",
+        "정밀 스트립 기술 안내(영문)"
+      ],
+      "quality": [
+        "소재 증명서(MTC)는 누가 발행하나요?",
+        "제조사가 발행합니다. 동쥔 메탈테크는 현품 표시와 증명서의 용해번호 또는 로트번호가 일치하는지 확인할 수 있도록 자료를 조율합니다. 최종 승인은 구매자가 주문 조건에 따라 판단합니다.",
+        "품질·추적성 안내(영문)"
+      ]
+    }
   },
   "ja": {
     "prefix": "ja",
@@ -213,7 +259,30 @@
         "寸法・数量・公差・加工の有無",
         "必要書類・検査条件・原産地の制約・納入先・希望納期"
       ]
-    ]
+    ],
+    "buyer_qa_title": "調達に関するよくある質問",
+    "buyer_qa": {
+      "heavy-plate": [
+        "特注の厚板は、鋼種と寸法だけで手配可否を判断できますか？",
+        "鋼種と寸法だけでは手配可否は確定できません。製品規格、納入状態、数量、寸法公差もご提示ください。超音波探傷試験（UT）が必要な場合は、適用規格と合否判定基準を添えてください。",
+        "厚板の技術資料（英語）"
+      ],
+      "nickel-alloys": [
+        "UNS番号だけでニッケル合金を発注できますか？",
+        "UNS番号は合金を識別するもので、製品規格の代わりにはなりません。板・帯・棒・鍛造品の別、適用製品規格、納入状態、必要な検査書類を指定してください。",
+        "ニッケル合金の技術資料（英語）"
+      ],
+      "precision-strip": [
+        "精密帯鋼は、公称厚さのほかに何を確認すべきですか？",
+        "厚さ・幅の公差、硬さまたは引張強さの許容範囲、端面形状とバリの条件を明確にします。連続加工に使う場合は、コイル重量、巻き方向、継ぎ目の可否も確認します。",
+        "精密帯鋼の技術資料（英語）"
+      ],
+      "quality": [
+        "材料証明書（ミルシート）は誰が発行しますか？",
+        "材料証明書は製造元が発行します。トンジュン金属は現品表示と書類のヒート番号またはロット番号を照合できるよう、資料を調整します。最終承認は購入者が注文条件に基づいて行います。",
+        "品質・トレーサビリティの資料（英語）"
+      ]
+    }
   },
   "de": {
     "prefix": "de",
@@ -285,6 +354,29 @@
         "Abmessungen, Toleranzen, Lieferzustand, Menge und Einsatz angeben",
         "Prüfungen, Bescheinigungen, gewünschte Lieferfrist und Vorgaben zu Ursprung oder Herstellwerk ergänzen"
       ]
-    ]
+    ],
+    "buyer_qa_title": "Häufige Fragen zur Beschaffung",
+    "buyer_qa": {
+      "heavy-plate": [
+        "Reichen Werkstoff und Abmessungen für eine Anfrage zu Grobblech im Sonderformat?",
+        "Damit lässt sich die Beschaffbarkeit noch nicht bestätigen. Nennen Sie auch Produktnorm, Lieferzustand, Menge und Toleranzen. Ist eine Ultraschallprüfung (UT) erforderlich, geben Sie Prüfnorm und Abnahmekriterien an.",
+        "Technische Hinweise zu Grobblech (Englisch)"
+      ],
+      "nickel-alloys": [
+        "Reicht die UNS-Nummer zur Bestellung einer Nickellegierung?",
+        "Die UNS-Nummer identifiziert die Legierung, ersetzt aber keine Produktnorm. Geben Sie Produktform, anwendbare Produktnorm, Lieferzustand und erforderliche Prüfunterlagen an.",
+        "Technische Hinweise zu Nickellegierungen (Englisch)"
+      ],
+      "precision-strip": [
+        "Was muss bei Präzisionsband außer der Nenndicke festgelegt werden?",
+        "Klären Sie Dicken- und Breitentoleranz, den zulässigen Bereich für Härte oder Zugfestigkeit sowie Kantenausführung und Grat. Bei kontinuierlicher Verarbeitung sind auch Coilgewicht, Wickelrichtung und zulässige Verbindungsstellen relevant.",
+        "Technische Hinweise zu Präzisionsband (Englisch)"
+      ],
+      "quality": [
+        "Wer stellt die Werkstoffprüfbescheinigung aus?",
+        "Die Werkstoffprüfbescheinigung stellt das Herstellwerk aus. Tongjun koordiniert die Unterlagen für den Abgleich von Schmelzen- oder Chargennummer mit der Kennzeichnung. Die endgültige Freigabe obliegt dem Käufer nach Bestellvorgaben.",
+        "Hinweise zu Qualität und Rückverfolgbarkeit (Englisch)"
+      ]
+    }
   }
 }

@@ -52,6 +52,13 @@ def render(code, idx):
     shortcuts = ''.join(
         f'<a class="tj-card" href="{path_for(code,ROUTES[j])}"><strong>{esc(row["pages"][j][0])}</strong><span>{esc(row["pages"][j][1])}</span></a>'
         for j in (2,3,4)) if idx == 0 else ''
+    qa = ''
+    if route in row['buyer_qa']:
+        q, answer, evidence = map(esc, row['buyer_qa'][route])
+        qa = (f'<section class="tj-buyer-qa" aria-labelledby="buyer-question">'
+              f'<p>{esc(row["buyer_qa_title"])}</p><h2 id="buyer-question">{q}</h2>'
+              f'<p>{answer}</p><a href="{path_for("en",route)}" hreflang="en">{evidence}</a></section>')
+    original = f'<a class="tj-original" href="{path_for("en",route)}" hreflang="en">{esc(nav[14])}</a>' if not qa else ''
     photo = '<picture><source media="(max-width:860px)" srcset="/assets/images/hero-special-metals-r15-24-mobile.webp"><img src="/assets/images/hero-special-metals-r15-24.webp" alt="" width="2560" height="1440" fetchpriority="high"></picture>' if idx==0 else ''
     return f'''<!doctype html>
 <html lang="{code}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -68,7 +75,8 @@ def render(code, idx):
 <div class="tj-actions"><a class="tj-primary" href="{ctalink}">{esc(cta)}</a><a href="mailto:ask2205@outlook.com">{esc(nav[7])}</a></div></div></section>
 <section class="tj-wrap tj-section"><h2>{esc(nav[13])}</h2><ol class="tj-checks">{accord}</ol>
 {f'<div class="tj-cards">{shortcuts}</div>' if shortcuts else ''}
-<a class="tj-original" href="{path_for('en',route)}" hreflang="en">{esc(nav[14])}</a></section></main>
+{qa}
+{original}</section></main>
 <footer><div class="tj-wrap tj-bottom"><span>Tongjun Metal Technology (Wuxi) Co., Ltd.</span><a href="/privacy">{esc(nav[9])}</a><a href="/terms">{esc(nav[10])}</a></div></footer>
 </body></html>
 '''
@@ -83,6 +91,9 @@ def run(out):
         raise ValueError('Baseline is not the live R15.26 source artifact')
     if set(LOCALES) != set(LANGS)-{'en'}: raise ValueError('Missing locale')
     for loc in LOCALES.values():
+        qa = loc['buyer_qa']
+        if set(qa) != {'heavy-plate','nickel-alloys','precision-strip','quality'} or any(len(row)!=3 or not all(isinstance(value,str) and value.strip() for value in row) for row in qa.values()):
+            raise ValueError('Incomplete buyer Q&A')
         if len(loc['pages'])!=len(ROUTES) or len(loc['labels'])!=15 or any(len(p)!=5 or not all(x.strip() for x in p) for p in loc['pages']):
             raise ValueError('Incomplete translation')
         if (out/loc['prefix']).exists(): raise ValueError('Locale already exists')
@@ -135,6 +146,12 @@ def verify(out):
             p=directory/((route or 'index')+'.html')
             text=p.read_text(encoding='utf-8')
             if 'lang="'+code+'"' not in text or 'href="'+ORIGIN+path_for(code,route)+'"' not in text: raise ValueError(f'Missing language or canonical: {p}')
+            if code != 'en':
+                has_qa = route in LOCALES[code]['buyer_qa']
+                if has_qa != ('id="buyer-question"' in text):
+                    raise ValueError(f'Buyer Q&A count mismatch: {p}')
+                if has_qa and f'<a href="{path_for("en",route)}" hreflang="en">' not in text:
+                    raise ValueError(f'Missing corresponding English reference: {p}')
             if tags(route) not in text: raise ValueError(f'Nonreciprocal hreflang: {p}')
             if code!='en' and ('<script' in text or '<form' in text or '<h1>' not in text): raise ValueError(f'Unexpected form/script or missing title: {p}')
     print('PASS: 28 localized pages, 7 reciprocal language clusters, 46 original sitemap URLs')
