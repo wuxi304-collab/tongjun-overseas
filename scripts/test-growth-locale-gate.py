@@ -32,6 +32,8 @@ def run(source):
             print('REJECTED',reason)
             path.write_bytes(original)
 
+        mutate('heavy-plate.html','id="tj-material-guide"','id="bad-guide"','/heavy-plate:buyer-guide')
+        mutate('ja/nickel-alloys.html','ASME SB-575','ASME SB-574','/ja/nickel-alloys:buyer-guide')
         mutate('index.html','<html lang="en">','<html>','/:lang')
         mutate('index.html','rel="canonical"','rel="icon"','/:canonical')
         mutate('index.html','</head>','<link rel="alternate" hreflang="ja" href="/wrong"></head>', '/:alternates')
@@ -62,7 +64,7 @@ def run(source):
     for x, y in [('ASTM A240','ASTM B240'),('GB/T 713.7','GB/T 713.8'),('C-276','C-277')]:
         if gate.tokens(x)==gate.tokens(y):
             raise RuntimeError('identifier drift: '+x)
-    print('PASS: real 35-page overlay, 11 mutations rejected, 3 identifier comparisons')
+    print('PASS: real 35-page overlay, 13 mutations rejected, 3 identifier comparisons')
 
 
 if __name__=='__main__':

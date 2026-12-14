@@ -72,7 +72,8 @@ def check(root):
             errors.append(key)
 
     identity = json.loads((root/'.well-known/release.json').read_text(encoding='utf8'))
-    for key, value in {'source_commit':site.BASE_COMMIT, 'canonical_origin':site.ORIGIN,
+    for key, value in {'buyer_guide_sha256':sha256((site.ROOT/'content/buyer-material-guides.json').read_bytes()).hexdigest(),
+                       'source_commit':site.BASE_COMMIT, 'canonical_origin':site.ORIGIN,
                        'static_overlay':site.RELEASE, 'locale_catalog_sha256':sha256(
                            (site.ROOT/'content/site-locales.json').read_bytes()).hexdigest()}.items():
         require(identity.get(key) == value, 'release:'+key)
@@ -111,6 +112,9 @@ def check(root):
             require(not p.duplicate_alternate and p.alternates == alternatives, path+':alternates')
             choices = [(c,c,u,'page' if c==code else None) for c,u in urls.items()]
             require(p.choices==choices, path+':switch')
+            guide = site.buyer_guide(code, route).encode('utf8')
+            require(data.count(b'id="tj-material-guide"') == bool(guide)
+                    and (not guide or data.count(guide) == 1), path+':buyer-guide')
             if code == 'en':
                 continue
             loc = site.LOCALES[code]

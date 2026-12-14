@@ -15,3 +15,5 @@
 .tj-title-ja-line{display:block;width:fit-content;max-width:100%;overflow-wrap:normal;line-break:strict}
 
 .tj-buyer-qa{margin-block:28px 0;padding:clamp(16px,3vw,28px);border:1px solid #c1ccd6;border-inline-start:4px solid #925024;background:#fff}.tj-buyer-qa p{margin:.45em 0;max-width:74ch}.tj-buyer-qa p:first-child{color:#65330e;font-size:.85rem;font-weight:750}.tj-buyer-qa h2{font-size:clamp(1.12rem,2.3vw,1.5rem);line-height:1.35}.tj-buyer-qa a{display:inline-block;margin-top:.55em;text-underline-offset:.16em}
+
+.tj-material-evidence{color:#17232f;color-scheme:light}.tj-material-evidence a{color:#234a68}.tj-evidence-wrap{padding-block-end:32px}.tj-material-evidence h2{overflow-wrap:anywhere}

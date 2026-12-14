@@ -15,6 +15,9 @@ ROUTES = ['', 'about', 'heavy-plate', 'nickel-alloys', 'precision-strip', 'quali
 LANGS = {'en':'English', 'zh-CN':'简体中文', 'ko':'한국어', 'ja':'日本語', 'de':'Deutsch'}
 LOCALES = json.loads((ROOT / 'content/site-locales.json').read_text(encoding='utf-8'))
 ASSET = 'assets/i18n-tongjun.css'
+GUIDES = json.loads((ROOT / 'content/buyer-material-guides.json').read_text(encoding='utf-8'))
+EVIDENCE = {r['evidence_id']: r for r in json.loads(
+    (ROOT / 'docs/growth-os/material-evidence.json').read_text(encoding='utf-8'))['records'] if 'evidence_id' in r}
 RELEASE = 'R15.26-i18n.1'
 
 def path_for(code, route):
@@ -31,6 +34,25 @@ def tags(route):
     return ''.join(
         f'<link rel="alternate" hreflang="{code}" href="{ORIGIN}{path_for(code if code != "x-default" else "en", route)}">\n'
         for code in [*LANGS, 'x-default'])
+
+def buyer_guide(code, route):
+    if route not in GUIDES:
+        return ''
+    row = GUIDES[route]
+    ref = EVIDENCE[row['reference']]
+    if ref.get('evidence_status') != 'MANUFACTURER_REFERENCE' or ref.get('tested_sourcing') is not None:
+        raise ValueError('Unexpected buyer-guide evidence status')
+    url = ref['source']
+    if not re.fullmatch(r'https://(?:otke-cdn[.]outokumpu[.]com|haynesintl[.]com)/[^<>"\s]+', url):
+        raise ValueError('Unapproved buyer-guide evidence link')
+    values = row['copy'][code]
+    if not all(token in ' '.join(values) for token in row['tokens']):
+        raise ValueError('Buyer-guide technical identifiers changed: '+code+'/'+route)
+    title, body, link = map(html.escape, values)
+    return (f'<section class="tj-buyer-qa tj-material-evidence" aria-labelledby="tj-material-guide">'
+            f'<h2 id="tj-material-guide">{title}</h2><p>{body}</p>'
+            f'<a href="{html.escape(url, quote=True)}">{link}</a></section>')
+
 
 def render(code, idx):
     row=LOCALES[code]
@@ -58,6 +80,8 @@ def render(code, idx):
         qa = (f'<section class="tj-buyer-qa" aria-labelledby="buyer-question">'
               f'<p>{esc(row["buyer_qa_title"])}</p><h2 id="buyer-question">{q}</h2>'
               f'<p>{answer}</p><a href="{path_for("en",route)}" hreflang="en">{evidence}</a></section>')
+    guide = buyer_guide(code,route)
+    guide = '\n' + guide if guide else ''
     original = f'<a class="tj-original" href="{path_for("en",route)}" hreflang="en">{esc(nav[14])}</a>' if not qa else ''
     photo = '<picture><source media="(max-width:860px)" srcset="/assets/images/hero-special-metals-r15-24-mobile.webp"><img src="/assets/images/hero-special-metals-r15-24.webp" alt="" width="2560" height="1440" fetchpriority="high"></picture>' if idx==0 else ''
     return f'''<!doctype html>
@@ -75,7 +99,7 @@ def render(code, idx):
 <div class="tj-actions"><a class="tj-primary" href="{ctalink}">{esc(cta)}</a><a href="mailto:ask2205@outlook.com">{esc(nav[7])}</a></div></div></section>
 <section class="tj-wrap tj-section"><h2>{esc(nav[13])}</h2><ol class="tj-checks">{accord}</ol>
 {f'<div class="tj-cards">{shortcuts}</div>' if shortcuts else ''}
-{qa}
+{qa}{guide}
 {original}</section></main>
 <footer><div class="tj-wrap tj-bottom"><span>Tongjun Metal Technology (Wuxi) Co., Ltd.</span><a href="/privacy">{esc(nav[9])}</a><a href="/terms">{esc(nav[10])}</a></div></footer>
 </body></html>
@@ -109,6 +133,10 @@ def run(out):
             if s.count('</head>')!=1 or s.count('</header>')!=1:
                 raise ValueError(f'Unrecognized English shell: {p.name}')
             s=s.replace('</head>',tags(route)+f'<link rel="stylesheet" href="/{ASSET}"></head>')
+        if route in GUIDES:
+            if s.count('</main>') != 1:
+                raise ValueError(f'Unrecognized English content shell: {p.name}')
+            s=s.replace('</main>','<div class="wrap tj-evidence-wrap">'+buyer_guide('en',route)+'</div></main>')
         if '</header>' in s and s.count('</header>')==1:
             if route not in ROUTES: s=s.replace('</head>',f'<link rel="stylesheet" href="/{ASSET}"></head>',1)
             s=s.replace('</header>',links('en',route if route in ROUTES else '','Choose language')+'</header>')
@@ -129,7 +157,8 @@ def run(out):
         for i,route in enumerate(ROUTES):
             write(folder/((route or 'index')+'.html'),render(code,i))
     meta.update(canonical_origin=ORIGIN, static_overlay=RELEASE,
-                locale_catalog_sha256=hashlib.sha256((ROOT/'content/site-locales.json').read_bytes()).hexdigest())
+                locale_catalog_sha256=hashlib.sha256((ROOT/'content/site-locales.json').read_bytes()).hexdigest(),
+                buyer_guide_sha256=hashlib.sha256((ROOT/'content/buyer-material-guides.json').read_bytes()).hexdigest())
     write(out/'.well-known/release.json',json.dumps(meta,indent=2,sort_keys=True)+'\n')
     verify(out)
 

@@ -1,0 +1,24 @@
+{
+  "heavy-plate": {
+    "reference": "OUTO-QP-2205",
+    "tokens": ["2205", "S31803", "S32205"],
+    "copy": {
+      "en": ["Buying 2205 plate? Specify the exact UNS number", "Outokumpu lists UNS S31803 and separately notes availability as UNS S32205. State the required UNS, product standard and edition, thickness × width × length, quantity and inspection requirements. Confirm the ordered designation on the mill test certificate; do not assume dual certification.", "Outokumpu quarto plate programme"],
+      "zh-CN": ["采购 2205 厚板，先写明 UNS 编号", "Outokumpu 手册列出 UNS S31803，并在脚注另列可按 UNS S32205 提供。询价请写明 UNS 编号、产品标准及版本、厚×宽×长、数量和检验要求。最终按质保书核对，不默认双认证。", "Outokumpu 厚板手册"],
+      "ja": ["2205 厚板の調達では UNS 番号を明記", "Outokumpu の資料は UNS S31803 を掲載し、UNS S32205 でも供給可能と別記しています。見積依頼には UNS 番号、製品規格と版、板厚×幅×長さ、数量、検査要件を記載してください。二重認証を前提とせず、ミルシートで確認してください。", "Outokumpu の厚板資料"],
+      "ko": ["2205 후판 구매 시 정확한 UNS 번호를 명시하세요", "Outokumpu 자료에는 UNS S31803이 기재되어 있으며 UNS S32205도 공급 가능하다고 별도로 표시되어 있습니다. 견적 요청 시 UNS 번호, 제품 규격과 판본, 두께×폭×길이, 수량 및 검사 요건을 명시하세요. 이중 인증을 전제하지 말고 제조사 재질 증명서로 확인하세요.", "Outokumpu 후판 자료"],
+      "de": ["2205-Grobblech anfragen: genaue UNS-Nummer angeben", "Outokumpu führt UNS S31803 auf und nennt UNS S32205 separat als verfügbar. Geben Sie UNS-Nummer, Produktnorm und Ausgabe, Dicke × Breite × Länge, Menge und Prüfanforderungen an. Prüfen Sie die bestellte Bezeichnung im Werkszeugnis; eine Doppelzertifizierung ist nicht vorauszusetzen.", "Outokumpu-Grobblechprogramm"]
+    }
+  },
+  "nickel-alloys": {
+    "reference": "HAYNES-PL-C276",
+    "tokens": ["C-276", "N10276", "ASTM B575", "ASME SB-575"],
+    "copy": {
+      "en": ["C-276 plate: confirm the product form before choosing a specification", "Haynes lists ASTM B575 and ASME SB-575 for sheet, plate and strip of C-276 (UNS N10276). This listing does not cover bar or pipe. In your RFQ, state the form, applicable specification and edition, dimensions, quantity and inspection documents required.", "Haynes C-276 specifications"],
+      "zh-CN": ["C-276 采购先确认形态，再核对执行标准", "Haynes 对 C-276（UNS N10276）的薄板、厚板和带材列出 ASTM B575、ASME SB-575；不能把这条资料套用到棒材或管材。询价请写明产品形态、执行标准及版本、尺寸、数量和所需检验文件。", "Haynes C-276 技术资料"],
+      "ja": ["C-276 の見積依頼は製品形状の確認から", "Haynes は C-276（UNS N10276）の薄板、厚板、帯材について ASTM B575 と ASME SB-575 を挙げています。棒材や管材にこの記載を適用しないでください。製品形状、適用規格と版、寸法、数量、必要な検査書類を指定してください。", "Haynes C-276 の規格資料"],
+      "ko": ["C-276 견적 요청: 제품 형태부터 확인하세요", "Haynes는 C-276(UNS N10276)의 박판·후판·스트립에 ASTM B575 및 ASME SB-575를 제시합니다. 이 자료를 봉재나 관재에 그대로 적용하지 마세요. 제품 형태, 적용 규격과 판본, 치수, 수량, 필요한 검사 서류를 명시하세요.", "Haynes C-276 규격 자료"],
+      "de": ["C-276 anfragen: erst die Produktform, dann die Norm klären", "Haynes nennt für C-276 (UNS N10276) als Feinblech, Grobblech und Band ASTM B575 und ASME SB-575. Dieser Verweis gilt nicht für Stangen oder Rohre. Geben Sie Produktform, anzuwendende Norm und Ausgabe, Abmessungen, Menge und geforderte Prüfunterlagen an.", "Haynes-Spezifikationen für C-276"]
+    }
+  }
+}
