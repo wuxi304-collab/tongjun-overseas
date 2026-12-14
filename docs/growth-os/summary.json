@@ -1,0 +1,215 @@
+{
+  "prod": {
+    "observed_at_utc": "2026-12-14T04:28:07.052889+00:00",
+    "summary": {
+      "urls_checked": 7,
+      "http_200": 1,
+      "review_items": 6
+    },
+    "market_coverage": {
+      "CN": "NOT TESTED",
+      "US": "NOT TESTED",
+      "DE": "NOT TESTED",
+      "GB": "NOT TESTED",
+      "JP": "NOT TESTED",
+      "KR": "NOT TESTED",
+      "VN": "NOT TESTED",
+      "IN": "NOT TESTED",
+      "SG": "NOT TESTED",
+      "AE": "NOT TESTED",
+      "SA": "NOT TESTED"
+    },
+    "sitemaps": [
+      {
+        "url": "https://exoticalloycn.com/sitemap.xml",
+        "status": 503,
+        "error": null,
+        "response_headers_ms": 5033,
+        "location": null,
+        "bytes": 98,
+        "entry_count": 0,
+        "unique_entry_count": 0
+      },
+      {
+        "url": "https://exoticalloycn.com/sitemap-languages.xml",
+        "status": 503,
+        "error": null,
+        "response_headers_ms": 3778,
+        "location": null,
+        "bytes": 98,
+        "entry_count": 0,
+        "unique_entry_count": 0
+      }
+    ],
+    "release": {
+      "url": "https://exoticalloycn.com/.well-known/release.json",
+      "status": 503,
+      "error": null,
+      "response_headers_ms": 3522,
+      "location": null,
+      "bytes": 98
+    },
+    "not_tested": [
+      "search-engine index coverage",
+      "Core Web Vitals and mobile visuals",
+      "AI brand citations",
+      "RFQ write and CRM",
+      "failure recovery"
+    ],
+    "status_map": {
+      "https://exoticalloycn.com/": 503,
+      "https://exoticalloycn.com/about": 503,
+      "https://exoticalloycn.com/heavy-plate": 503,
+      "https://exoticalloycn.com/nickel-alloys": 503,
+      "https://exoticalloycn.com/precision-strip": 503,
+      "https://exoticalloycn.com/quality": 503,
+      "https://exoticalloycn.com/rfq": 200
+    }
+  },
+  "candidate": {
+    "observed_at_utc": "2026-12-14T04:29:21.356781+00:00",
+    "summary": {
+      "urls_checked": 74,
+      "http_200": 74,
+      "review_items": 0
+    },
+    "market_coverage": {
+      "CN": "NOT TESTED",
+      "US": "NOT TESTED",
+      "DE": "NOT TESTED",
+      "GB": "NOT TESTED",
+      "JP": "NOT TESTED",
+      "KR": "NOT TESTED",
+      "VN": "NOT TESTED",
+      "IN": "NOT TESTED",
+      "SG": "NOT TESTED",
+      "AE": "NOT TESTED",
+      "SA": "NOT TESTED"
+    },
+    "sitemaps": [
+      {
+        "url": "http://127.0.0.1:8767/sitemap.xml",
+        "status": 200,
+        "error": null,
+        "response_headers_ms": 2,
+        "location": null,
+        "bytes": 5323,
+        "root": "urlset",
+        "entry_count": 46,
+        "unique_entry_count": 46
+      },
+      {
+        "url": "http://127.0.0.1:8767/sitemap-languages.xml",
+        "status": 200,
+        "error": null,
+        "response_headers_ms": 1,
+        "location": null,
+        "bytes": 1894,
+        "root": "urlset",
+        "entry_count": 28,
+        "unique_entry_count": 28
+      }
+    ],
+    "release": {
+      "url": "http://127.0.0.1:8767/.well-known/release.json",
+      "status": 200,
+      "error": null,
+      "response_headers_ms": 1,
+      "location": null,
+      "bytes": 664,
+      "identity": {
+        "source_commit": "652ac28f6ef36dad5821694a76f6ca401ee1bb5b",
+        "site_release": "V34.152 R15.26",
+        "static_overlay": "R15.26-i18n.1",
+        "canonical_origin": "https://www.exoticalloycn.com"
+      }
+    },
+    "not_tested": [
+      "search-engine index coverage",
+      "Core Web Vitals and mobile visuals",
+      "AI brand citations",
+      "RFQ write and CRM",
+      "failure recovery"
+    ],
+    "status_map": {
+      "http://127.0.0.1:8767/": 200,
+      "http://127.0.0.1:8767/about": 200,
+      "http://127.0.0.1:8767/alloy-625-china": 200,
+      "http://127.0.0.1:8767/alloy-825-china": 200,
+      "http://127.0.0.1:8767/alloy-c276-china": 200,
+      "http://127.0.0.1:8767/alloys": 200,
+      "http://127.0.0.1:8767/capabilities": 200,
+      "http://127.0.0.1:8767/de/": 200,
+      "http://127.0.0.1:8767/de/about": 200,
+      "http://127.0.0.1:8767/de/heavy-plate": 200,
+      "http://127.0.0.1:8767/de/nickel-alloys": 200,
+      "http://127.0.0.1:8767/de/precision-strip": 200,
+      "http://127.0.0.1:8767/de/quality": 200,
+      "http://127.0.0.1:8767/de/rfq": 200,
+      "http://127.0.0.1:8767/document-center": 200,
+      "http://127.0.0.1:8767/extra-wide-stainless-plate-china": 200,
+      "http://127.0.0.1:8767/heavy-plate": 200,
+      "http://127.0.0.1:8767/heavy-plate-pressure-equipment": 200,
+      "http://127.0.0.1:8767/industries": 200,
+      "http://127.0.0.1:8767/invar-36": 200,
+      "http://127.0.0.1:8767/invar-36-china": 200,
+      "http://127.0.0.1:8767/invar-aerospace-tooling": 200,
+      "http://127.0.0.1:8767/invar-lng": 200,
+      "http://127.0.0.1:8767/ja/": 200,
+      "http://127.0.0.1:8767/ja/about": 200,
+      "http://127.0.0.1:8767/ja/heavy-plate": 200,
+      "http://127.0.0.1:8767/ja/nickel-alloys": 200,
+      "http://127.0.0.1:8767/ja/precision-strip": 200,
+      "http://127.0.0.1:8767/ja/quality": 200,
+      "http://127.0.0.1:8767/ja/rfq": 200,
+      "http://127.0.0.1:8767/ko/": 200,
+      "http://127.0.0.1:8767/ko/about": 200,
+      "http://127.0.0.1:8767/ko/heavy-plate": 200,
+      "http://127.0.0.1:8767/ko/nickel-alloys": 200,
+      "http://127.0.0.1:8767/ko/precision-strip": 200,
+      "http://127.0.0.1:8767/ko/quality": 200,
+      "http://127.0.0.1:8767/ko/rfq": 200,
+      "http://127.0.0.1:8767/material-compare": 200,
+      "http://127.0.0.1:8767/materials": 200,
+      "http://127.0.0.1:8767/nickel-alloys": 200,
+      "http://127.0.0.1:8767/nickel-process-equipment": 200,
+      "http://127.0.0.1:8767/precision-stainless-strip-china": 200,
+      "http://127.0.0.1:8767/precision-strip": 200,
+      "http://127.0.0.1:8767/precision-strip-bellows": 200,
+      "http://127.0.0.1:8767/privacy": 200,
+      "http://127.0.0.1:8767/product-forms": 200,
+      "http://127.0.0.1:8767/products": 200,
+      "http://127.0.0.1:8767/quality": 200,
+      "http://127.0.0.1:8767/resource-invar-lng-vs-tooling": 200,
+      "http://127.0.0.1:8767/resource-precision-strip-buyers-guide": 200,
+      "http://127.0.0.1:8767/resource-qualify-china-special-metals": 200,
+      "http://127.0.0.1:8767/resources": 200,
+      "http://127.0.0.1:8767/rfq": 200,
+      "http://127.0.0.1:8767/standards": 200,
+      "http://127.0.0.1:8767/standards-matrix": 200,
+      "http://127.0.0.1:8767/super-duplex-2507-plate-china": 200,
+      "http://127.0.0.1:8767/supply-route": 200,
+      "http://127.0.0.1:8767/technical-alloy-625": 200,
+      "http://127.0.0.1:8767/technical-alloy-718": 200,
+      "http://127.0.0.1:8767/technical-alloy-825": 200,
+      "http://127.0.0.1:8767/technical-alloy-c276": 200,
+      "http://127.0.0.1:8767/technical-data": 200,
+      "http://127.0.0.1:8767/technical-invar-36": 200,
+      "http://127.0.0.1:8767/technical-super-duplex-2507": 200,
+      "http://127.0.0.1:8767/terms": 200,
+      "http://127.0.0.1:8767/titanium-heat-exchangers": 200,
+      "http://127.0.0.1:8767/titanium-zirconium": 200,
+      "http://127.0.0.1:8767/zh/": 200,
+      "http://127.0.0.1:8767/zh/about": 200,
+      "http://127.0.0.1:8767/zh/heavy-plate": 200,
+      "http://127.0.0.1:8767/zh/nickel-alloys": 200,
+      "http://127.0.0.1:8767/zh/precision-strip": 200,
+      "http://127.0.0.1:8767/zh/quality": 200,
+      "http://127.0.0.1:8767/zh/rfq": 200
+    }
+  },
+  "interpretation": {
+    "prod": "Cloud node observed mixed 503/timeout/direct DNS errors; cannot attribute to origin or a market. Earlier Windows check obtained both host certificates and the live release.",
+    "candidate": "Rebuilt exact production source SHA and layered the candidate from 5550a04. Loopback HTTP, not a Tencent deployment or public-market result. npm run check passed on base before overlay."
+  }
+}

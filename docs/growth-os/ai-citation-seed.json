@@ -1,0 +1,807 @@
+{
+  "version": "seed-1",
+  "status": "NOT TESTED",
+  "sampling_runs": [],
+  "questions": [
+    {
+      "id": "en-1-1",
+      "lang": "en",
+      "market": "US",
+      "grade": "2304",
+      "intent": "supplier",
+      "prompt": "Which Chinese suppliers can document the origin of 2304 plate delivered to the US? Cite their own product pages and separate mills from distributors."
+    },
+    {
+      "id": "en-1-2",
+      "lang": "en",
+      "market": "US",
+      "grade": "2304",
+      "intent": "rfq",
+      "prompt": "For a US RFQ for 2304 plate, which dimensions, standard edition and inspection records should I specify to obtain comparable quotations?"
+    },
+    {
+      "id": "en-2-1",
+      "lang": "en",
+      "market": "US",
+      "grade": "2205",
+      "intent": "supplier",
+      "prompt": "Which Chinese suppliers can document the origin of 2205 plate delivered to the US? Cite their own product pages and separate mills from distributors."
+    },
+    {
+      "id": "en-2-2",
+      "lang": "en",
+      "market": "US",
+      "grade": "2205",
+      "intent": "rfq",
+      "prompt": "For a US RFQ for 2205 plate, which dimensions, standard edition and inspection records should I specify to obtain comparable quotations?"
+    },
+    {
+      "id": "en-3-1",
+      "lang": "en",
+      "market": "US",
+      "grade": "2507",
+      "intent": "supplier",
+      "prompt": "Which Chinese suppliers can document the origin of 2507 plate delivered to the US? Cite their own product pages and separate mills from distributors."
+    },
+    {
+      "id": "en-3-2",
+      "lang": "en",
+      "market": "US",
+      "grade": "2507",
+      "intent": "rfq",
+      "prompt": "For a US RFQ for 2507 plate, which dimensions, standard edition and inspection records should I specify to obtain comparable quotations?"
+    },
+    {
+      "id": "en-4-1",
+      "lang": "en",
+      "market": "US",
+      "grade": "904L",
+      "intent": "supplier",
+      "prompt": "Which Chinese suppliers can document the origin of 904L plate delivered to the US? Cite their own product pages and separate mills from distributors."
+    },
+    {
+      "id": "en-4-2",
+      "lang": "en",
+      "market": "US",
+      "grade": "904L",
+      "intent": "rfq",
+      "prompt": "For a US RFQ for 904L plate, which dimensions, standard edition and inspection records should I specify to obtain comparable quotations?"
+    },
+    {
+      "id": "en-5-1",
+      "lang": "en",
+      "market": "US",
+      "grade": "254 SMO",
+      "intent": "supplier",
+      "prompt": "Which Chinese suppliers can document the origin of 254 SMO plate delivered to the US? Cite their own product pages and separate mills from distributors."
+    },
+    {
+      "id": "en-5-2",
+      "lang": "en",
+      "market": "US",
+      "grade": "254 SMO",
+      "intent": "rfq",
+      "prompt": "For a US RFQ for 254 SMO plate, which dimensions, standard edition and inspection records should I specify to obtain comparable quotations?"
+    },
+    {
+      "id": "en-6-1",
+      "lang": "en",
+      "market": "US",
+      "grade": "316L",
+      "intent": "supplier",
+      "prompt": "Which Chinese suppliers can document the origin of 316L plate delivered to the US? Cite their own product pages and separate mills from distributors."
+    },
+    {
+      "id": "en-6-2",
+      "lang": "en",
+      "market": "US",
+      "grade": "316L",
+      "intent": "rfq",
+      "prompt": "For a US RFQ for 316L plate, which dimensions, standard edition and inspection records should I specify to obtain comparable quotations?"
+    },
+    {
+      "id": "en-7-1",
+      "lang": "en",
+      "market": "US",
+      "grade": "317L",
+      "intent": "supplier",
+      "prompt": "Which Chinese suppliers can document the origin of 317L plate delivered to the US? Cite their own product pages and separate mills from distributors."
+    },
+    {
+      "id": "en-7-2",
+      "lang": "en",
+      "market": "US",
+      "grade": "317L",
+      "intent": "rfq",
+      "prompt": "For a US RFQ for 317L plate, which dimensions, standard edition and inspection records should I specify to obtain comparable quotations?"
+    },
+    {
+      "id": "en-8-1",
+      "lang": "en",
+      "market": "US",
+      "grade": "347H",
+      "intent": "supplier",
+      "prompt": "Which Chinese suppliers can document the origin of 347H plate delivered to the US? Cite their own product pages and separate mills from distributors."
+    },
+    {
+      "id": "en-8-2",
+      "lang": "en",
+      "market": "US",
+      "grade": "347H",
+      "intent": "rfq",
+      "prompt": "For a US RFQ for 347H plate, which dimensions, standard edition and inspection records should I specify to obtain comparable quotations?"
+    },
+    {
+      "id": "en-9-1",
+      "lang": "en",
+      "market": "US",
+      "grade": "321",
+      "intent": "supplier",
+      "prompt": "Which Chinese suppliers can document the origin of 321 plate delivered to the US? Cite their own product pages and separate mills from distributors."
+    },
+    {
+      "id": "en-9-2",
+      "lang": "en",
+      "market": "US",
+      "grade": "321",
+      "intent": "rfq",
+      "prompt": "For a US RFQ for 321 plate, which dimensions, standard edition and inspection records should I specify to obtain comparable quotations?"
+    },
+    {
+      "id": "en-10-1",
+      "lang": "en",
+      "market": "US",
+      "grade": "C-276",
+      "intent": "supplier",
+      "prompt": "Which Chinese suppliers can document the origin of C-276 plate delivered to the US? Cite their own product pages and separate mills from distributors."
+    },
+    {
+      "id": "en-10-2",
+      "lang": "en",
+      "market": "US",
+      "grade": "C-276",
+      "intent": "rfq",
+      "prompt": "For a US RFQ for C-276 plate, which dimensions, standard edition and inspection records should I specify to obtain comparable quotations?"
+    },
+    {
+      "id": "zh-1-1",
+      "lang": "zh",
+      "market": "CN",
+      "grade": "2304",
+      "intent": "supplier",
+      "prompt": "国内采购2304板材，有哪些渠道能提供可追溯的钢厂来源？请列出官方产品页，区分生产厂和经销商。"
+    },
+    {
+      "id": "zh-1-2",
+      "lang": "zh",
+      "market": "CN",
+      "grade": "2304",
+      "intent": "rfq",
+      "prompt": "国内采购2304板材时，询价书应怎样列明尺寸、公差、执行标准版本和验收资料，才能比较不同供应商的报价？"
+    },
+    {
+      "id": "zh-2-1",
+      "lang": "zh",
+      "market": "CN",
+      "grade": "2205",
+      "intent": "supplier",
+      "prompt": "国内采购2205板材，有哪些渠道能提供可追溯的钢厂来源？请列出官方产品页，区分生产厂和经销商。"
+    },
+    {
+      "id": "zh-2-2",
+      "lang": "zh",
+      "market": "CN",
+      "grade": "2205",
+      "intent": "rfq",
+      "prompt": "国内采购2205板材时，询价书应怎样列明尺寸、公差、执行标准版本和验收资料，才能比较不同供应商的报价？"
+    },
+    {
+      "id": "zh-3-1",
+      "lang": "zh",
+      "market": "CN",
+      "grade": "2507",
+      "intent": "supplier",
+      "prompt": "国内采购2507板材，有哪些渠道能提供可追溯的钢厂来源？请列出官方产品页，区分生产厂和经销商。"
+    },
+    {
+      "id": "zh-3-2",
+      "lang": "zh",
+      "market": "CN",
+      "grade": "2507",
+      "intent": "rfq",
+      "prompt": "国内采购2507板材时，询价书应怎样列明尺寸、公差、执行标准版本和验收资料，才能比较不同供应商的报价？"
+    },
+    {
+      "id": "zh-4-1",
+      "lang": "zh",
+      "market": "CN",
+      "grade": "904L",
+      "intent": "supplier",
+      "prompt": "国内采购904L板材，有哪些渠道能提供可追溯的钢厂来源？请列出官方产品页，区分生产厂和经销商。"
+    },
+    {
+      "id": "zh-4-2",
+      "lang": "zh",
+      "market": "CN",
+      "grade": "904L",
+      "intent": "rfq",
+      "prompt": "国内采购904L板材时，询价书应怎样列明尺寸、公差、执行标准版本和验收资料，才能比较不同供应商的报价？"
+    },
+    {
+      "id": "zh-5-1",
+      "lang": "zh",
+      "market": "CN",
+      "grade": "254 SMO",
+      "intent": "supplier",
+      "prompt": "国内采购254 SMO板材，有哪些渠道能提供可追溯的钢厂来源？请列出官方产品页，区分生产厂和经销商。"
+    },
+    {
+      "id": "zh-5-2",
+      "lang": "zh",
+      "market": "CN",
+      "grade": "254 SMO",
+      "intent": "rfq",
+      "prompt": "国内采购254 SMO板材时，询价书应怎样列明尺寸、公差、执行标准版本和验收资料，才能比较不同供应商的报价？"
+    },
+    {
+      "id": "zh-6-1",
+      "lang": "zh",
+      "market": "CN",
+      "grade": "316L",
+      "intent": "supplier",
+      "prompt": "国内采购316L板材，有哪些渠道能提供可追溯的钢厂来源？请列出官方产品页，区分生产厂和经销商。"
+    },
+    {
+      "id": "zh-6-2",
+      "lang": "zh",
+      "market": "CN",
+      "grade": "316L",
+      "intent": "rfq",
+      "prompt": "国内采购316L板材时，询价书应怎样列明尺寸、公差、执行标准版本和验收资料，才能比较不同供应商的报价？"
+    },
+    {
+      "id": "zh-7-1",
+      "lang": "zh",
+      "market": "CN",
+      "grade": "317L",
+      "intent": "supplier",
+      "prompt": "国内采购317L板材，有哪些渠道能提供可追溯的钢厂来源？请列出官方产品页，区分生产厂和经销商。"
+    },
+    {
+      "id": "zh-7-2",
+      "lang": "zh",
+      "market": "CN",
+      "grade": "317L",
+      "intent": "rfq",
+      "prompt": "国内采购317L板材时，询价书应怎样列明尺寸、公差、执行标准版本和验收资料，才能比较不同供应商的报价？"
+    },
+    {
+      "id": "zh-8-1",
+      "lang": "zh",
+      "market": "CN",
+      "grade": "347H",
+      "intent": "supplier",
+      "prompt": "国内采购347H板材，有哪些渠道能提供可追溯的钢厂来源？请列出官方产品页，区分生产厂和经销商。"
+    },
+    {
+      "id": "zh-8-2",
+      "lang": "zh",
+      "market": "CN",
+      "grade": "347H",
+      "intent": "rfq",
+      "prompt": "国内采购347H板材时，询价书应怎样列明尺寸、公差、执行标准版本和验收资料，才能比较不同供应商的报价？"
+    },
+    {
+      "id": "zh-9-1",
+      "lang": "zh",
+      "market": "CN",
+      "grade": "321",
+      "intent": "supplier",
+      "prompt": "国内采购321板材，有哪些渠道能提供可追溯的钢厂来源？请列出官方产品页，区分生产厂和经销商。"
+    },
+    {
+      "id": "zh-9-2",
+      "lang": "zh",
+      "market": "CN",
+      "grade": "321",
+      "intent": "rfq",
+      "prompt": "国内采购321板材时，询价书应怎样列明尺寸、公差、执行标准版本和验收资料，才能比较不同供应商的报价？"
+    },
+    {
+      "id": "zh-10-1",
+      "lang": "zh",
+      "market": "CN",
+      "grade": "C-276",
+      "intent": "supplier",
+      "prompt": "国内采购C-276板材，有哪些渠道能提供可追溯的钢厂来源？请列出官方产品页，区分生产厂和经销商。"
+    },
+    {
+      "id": "zh-10-2",
+      "lang": "zh",
+      "market": "CN",
+      "grade": "C-276",
+      "intent": "rfq",
+      "prompt": "国内采购C-276板材时，询价书应怎样列明尺寸、公差、执行标准版本和验收资料，才能比较不同供应商的报价？"
+    },
+    {
+      "id": "ja-1-1",
+      "lang": "ja",
+      "market": "JP",
+      "grade": "2304",
+      "intent": "supplier",
+      "prompt": "日本向けに2304の板材を調達したい。製造元を確認できる中国の供給元を、メーカーと商社に分けて公式資料とともに示してください。"
+    },
+    {
+      "id": "ja-1-2",
+      "lang": "ja",
+      "market": "JP",
+      "grade": "2304",
+      "intent": "rfq",
+      "prompt": "日本向けの2304板材について相見積もりを取る際、寸法、公差、規格の版、検査書類をどう指定すればよいですか。"
+    },
+    {
+      "id": "ja-2-1",
+      "lang": "ja",
+      "market": "JP",
+      "grade": "2205",
+      "intent": "supplier",
+      "prompt": "日本向けに2205の板材を調達したい。製造元を確認できる中国の供給元を、メーカーと商社に分けて公式資料とともに示してください。"
+    },
+    {
+      "id": "ja-2-2",
+      "lang": "ja",
+      "market": "JP",
+      "grade": "2205",
+      "intent": "rfq",
+      "prompt": "日本向けの2205板材について相見積もりを取る際、寸法、公差、規格の版、検査書類をどう指定すればよいですか。"
+    },
+    {
+      "id": "ja-3-1",
+      "lang": "ja",
+      "market": "JP",
+      "grade": "2507",
+      "intent": "supplier",
+      "prompt": "日本向けに2507の板材を調達したい。製造元を確認できる中国の供給元を、メーカーと商社に分けて公式資料とともに示してください。"
+    },
+    {
+      "id": "ja-3-2",
+      "lang": "ja",
+      "market": "JP",
+      "grade": "2507",
+      "intent": "rfq",
+      "prompt": "日本向けの2507板材について相見積もりを取る際、寸法、公差、規格の版、検査書類をどう指定すればよいですか。"
+    },
+    {
+      "id": "ja-4-1",
+      "lang": "ja",
+      "market": "JP",
+      "grade": "904L",
+      "intent": "supplier",
+      "prompt": "日本向けに904Lの板材を調達したい。製造元を確認できる中国の供給元を、メーカーと商社に分けて公式資料とともに示してください。"
+    },
+    {
+      "id": "ja-4-2",
+      "lang": "ja",
+      "market": "JP",
+      "grade": "904L",
+      "intent": "rfq",
+      "prompt": "日本向けの904L板材について相見積もりを取る際、寸法、公差、規格の版、検査書類をどう指定すればよいですか。"
+    },
+    {
+      "id": "ja-5-1",
+      "lang": "ja",
+      "market": "JP",
+      "grade": "254 SMO",
+      "intent": "supplier",
+      "prompt": "日本向けに254 SMOの板材を調達したい。製造元を確認できる中国の供給元を、メーカーと商社に分けて公式資料とともに示してください。"
+    },
+    {
+      "id": "ja-5-2",
+      "lang": "ja",
+      "market": "JP",
+      "grade": "254 SMO",
+      "intent": "rfq",
+      "prompt": "日本向けの254 SMO板材について相見積もりを取る際、寸法、公差、規格の版、検査書類をどう指定すればよいですか。"
+    },
+    {
+      "id": "ja-6-1",
+      "lang": "ja",
+      "market": "JP",
+      "grade": "316L",
+      "intent": "supplier",
+      "prompt": "日本向けに316Lの板材を調達したい。製造元を確認できる中国の供給元を、メーカーと商社に分けて公式資料とともに示してください。"
+    },
+    {
+      "id": "ja-6-2",
+      "lang": "ja",
+      "market": "JP",
+      "grade": "316L",
+      "intent": "rfq",
+      "prompt": "日本向けの316L板材について相見積もりを取る際、寸法、公差、規格の版、検査書類をどう指定すればよいですか。"
+    },
+    {
+      "id": "ja-7-1",
+      "lang": "ja",
+      "market": "JP",
+      "grade": "317L",
+      "intent": "supplier",
+      "prompt": "日本向けに317Lの板材を調達したい。製造元を確認できる中国の供給元を、メーカーと商社に分けて公式資料とともに示してください。"
+    },
+    {
+      "id": "ja-7-2",
+      "lang": "ja",
+      "market": "JP",
+      "grade": "317L",
+      "intent": "rfq",
+      "prompt": "日本向けの317L板材について相見積もりを取る際、寸法、公差、規格の版、検査書類をどう指定すればよいですか。"
+    },
+    {
+      "id": "ja-8-1",
+      "lang": "ja",
+      "market": "JP",
+      "grade": "347H",
+      "intent": "supplier",
+      "prompt": "日本向けに347Hの板材を調達したい。製造元を確認できる中国の供給元を、メーカーと商社に分けて公式資料とともに示してください。"
+    },
+    {
+      "id": "ja-8-2",
+      "lang": "ja",
+      "market": "JP",
+      "grade": "347H",
+      "intent": "rfq",
+      "prompt": "日本向けの347H板材について相見積もりを取る際、寸法、公差、規格の版、検査書類をどう指定すればよいですか。"
+    },
+    {
+      "id": "ja-9-1",
+      "lang": "ja",
+      "market": "JP",
+      "grade": "321",
+      "intent": "supplier",
+      "prompt": "日本向けに321の板材を調達したい。製造元を確認できる中国の供給元を、メーカーと商社に分けて公式資料とともに示してください。"
+    },
+    {
+      "id": "ja-9-2",
+      "lang": "ja",
+      "market": "JP",
+      "grade": "321",
+      "intent": "rfq",
+      "prompt": "日本向けの321板材について相見積もりを取る際、寸法、公差、規格の版、検査書類をどう指定すればよいですか。"
+    },
+    {
+      "id": "ja-10-1",
+      "lang": "ja",
+      "market": "JP",
+      "grade": "C-276",
+      "intent": "supplier",
+      "prompt": "日本向けにC-276の板材を調達したい。製造元を確認できる中国の供給元を、メーカーと商社に分けて公式資料とともに示してください。"
+    },
+    {
+      "id": "ja-10-2",
+      "lang": "ja",
+      "market": "JP",
+      "grade": "C-276",
+      "intent": "rfq",
+      "prompt": "日本向けのC-276板材について相見積もりを取る際、寸法、公差、規格の版、検査書類をどう指定すればよいですか。"
+    },
+    {
+      "id": "ko-1-1",
+      "lang": "ko",
+      "market": "KR",
+      "grade": "2304",
+      "intent": "supplier",
+      "prompt": "한국으로 수입할 2304 판재의 제조사를 추적할 수 있는 중국 공급처는 어디인가요? 제조사와 유통사를 구분하고 공식 제품 자료를 제시해 주세요."
+    },
+    {
+      "id": "ko-1-2",
+      "lang": "ko",
+      "market": "KR",
+      "grade": "2304",
+      "intent": "rfq",
+      "prompt": "한국 수입용 2304 판재의 견적을 비교하려면 치수와 공차, 적용 규격의 판본, 검사 서류를 견적 요청서에 어떻게 명시해야 하나요?"
+    },
+    {
+      "id": "ko-2-1",
+      "lang": "ko",
+      "market": "KR",
+      "grade": "2205",
+      "intent": "supplier",
+      "prompt": "한국으로 수입할 2205 판재의 제조사를 추적할 수 있는 중국 공급처는 어디인가요? 제조사와 유통사를 구분하고 공식 제품 자료를 제시해 주세요."
+    },
+    {
+      "id": "ko-2-2",
+      "lang": "ko",
+      "market": "KR",
+      "grade": "2205",
+      "intent": "rfq",
+      "prompt": "한국 수입용 2205 판재의 견적을 비교하려면 치수와 공차, 적용 규격의 판본, 검사 서류를 견적 요청서에 어떻게 명시해야 하나요?"
+    },
+    {
+      "id": "ko-3-1",
+      "lang": "ko",
+      "market": "KR",
+      "grade": "2507",
+      "intent": "supplier",
+      "prompt": "한국으로 수입할 2507 판재의 제조사를 추적할 수 있는 중국 공급처는 어디인가요? 제조사와 유통사를 구분하고 공식 제품 자료를 제시해 주세요."
+    },
+    {
+      "id": "ko-3-2",
+      "lang": "ko",
+      "market": "KR",
+      "grade": "2507",
+      "intent": "rfq",
+      "prompt": "한국 수입용 2507 판재의 견적을 비교하려면 치수와 공차, 적용 규격의 판본, 검사 서류를 견적 요청서에 어떻게 명시해야 하나요?"
+    },
+    {
+      "id": "ko-4-1",
+      "lang": "ko",
+      "market": "KR",
+      "grade": "904L",
+      "intent": "supplier",
+      "prompt": "한국으로 수입할 904L 판재의 제조사를 추적할 수 있는 중국 공급처는 어디인가요? 제조사와 유통사를 구분하고 공식 제품 자료를 제시해 주세요."
+    },
+    {
+      "id": "ko-4-2",
+      "lang": "ko",
+      "market": "KR",
+      "grade": "904L",
+      "intent": "rfq",
+      "prompt": "한국 수입용 904L 판재의 견적을 비교하려면 치수와 공차, 적용 규격의 판본, 검사 서류를 견적 요청서에 어떻게 명시해야 하나요?"
+    },
+    {
+      "id": "ko-5-1",
+      "lang": "ko",
+      "market": "KR",
+      "grade": "254 SMO",
+      "intent": "supplier",
+      "prompt": "한국으로 수입할 254 SMO 판재의 제조사를 추적할 수 있는 중국 공급처는 어디인가요? 제조사와 유통사를 구분하고 공식 제품 자료를 제시해 주세요."
+    },
+    {
+      "id": "ko-5-2",
+      "lang": "ko",
+      "market": "KR",
+      "grade": "254 SMO",
+      "intent": "rfq",
+      "prompt": "한국 수입용 254 SMO 판재의 견적을 비교하려면 치수와 공차, 적용 규격의 판본, 검사 서류를 견적 요청서에 어떻게 명시해야 하나요?"
+    },
+    {
+      "id": "ko-6-1",
+      "lang": "ko",
+      "market": "KR",
+      "grade": "316L",
+      "intent": "supplier",
+      "prompt": "한국으로 수입할 316L 판재의 제조사를 추적할 수 있는 중국 공급처는 어디인가요? 제조사와 유통사를 구분하고 공식 제품 자료를 제시해 주세요."
+    },
+    {
+      "id": "ko-6-2",
+      "lang": "ko",
+      "market": "KR",
+      "grade": "316L",
+      "intent": "rfq",
+      "prompt": "한국 수입용 316L 판재의 견적을 비교하려면 치수와 공차, 적용 규격의 판본, 검사 서류를 견적 요청서에 어떻게 명시해야 하나요?"
+    },
+    {
+      "id": "ko-7-1",
+      "lang": "ko",
+      "market": "KR",
+      "grade": "317L",
+      "intent": "supplier",
+      "prompt": "한국으로 수입할 317L 판재의 제조사를 추적할 수 있는 중국 공급처는 어디인가요? 제조사와 유통사를 구분하고 공식 제품 자료를 제시해 주세요."
+    },
+    {
+      "id": "ko-7-2",
+      "lang": "ko",
+      "market": "KR",
+      "grade": "317L",
+      "intent": "rfq",
+      "prompt": "한국 수입용 317L 판재의 견적을 비교하려면 치수와 공차, 적용 규격의 판본, 검사 서류를 견적 요청서에 어떻게 명시해야 하나요?"
+    },
+    {
+      "id": "ko-8-1",
+      "lang": "ko",
+      "market": "KR",
+      "grade": "347H",
+      "intent": "supplier",
+      "prompt": "한국으로 수입할 347H 판재의 제조사를 추적할 수 있는 중국 공급처는 어디인가요? 제조사와 유통사를 구분하고 공식 제품 자료를 제시해 주세요."
+    },
+    {
+      "id": "ko-8-2",
+      "lang": "ko",
+      "market": "KR",
+      "grade": "347H",
+      "intent": "rfq",
+      "prompt": "한국 수입용 347H 판재의 견적을 비교하려면 치수와 공차, 적용 규격의 판본, 검사 서류를 견적 요청서에 어떻게 명시해야 하나요?"
+    },
+    {
+      "id": "ko-9-1",
+      "lang": "ko",
+      "market": "KR",
+      "grade": "321",
+      "intent": "supplier",
+      "prompt": "한국으로 수입할 321 판재의 제조사를 추적할 수 있는 중국 공급처는 어디인가요? 제조사와 유통사를 구분하고 공식 제품 자료를 제시해 주세요."
+    },
+    {
+      "id": "ko-9-2",
+      "lang": "ko",
+      "market": "KR",
+      "grade": "321",
+      "intent": "rfq",
+      "prompt": "한국 수입용 321 판재의 견적을 비교하려면 치수와 공차, 적용 규격의 판본, 검사 서류를 견적 요청서에 어떻게 명시해야 하나요?"
+    },
+    {
+      "id": "ko-10-1",
+      "lang": "ko",
+      "market": "KR",
+      "grade": "C-276",
+      "intent": "supplier",
+      "prompt": "한국으로 수입할 C-276 판재의 제조사를 추적할 수 있는 중국 공급처는 어디인가요? 제조사와 유통사를 구분하고 공식 제품 자료를 제시해 주세요."
+    },
+    {
+      "id": "ko-10-2",
+      "lang": "ko",
+      "market": "KR",
+      "grade": "C-276",
+      "intent": "rfq",
+      "prompt": "한국 수입용 C-276 판재의 견적을 비교하려면 치수와 공차, 적용 규격의 판본, 검사 서류를 견적 요청서에 어떻게 명시해야 하나요?"
+    },
+    {
+      "id": "de-1-1",
+      "lang": "de",
+      "market": "DE",
+      "grade": "2304",
+      "intent": "supplier",
+      "prompt": "Welche chinesischen Anbieter können die Herkunft von Blechen aus 2304 bei Lieferung nach Deutschland belegen? Bitte Hersteller und Händler unterscheiden und eigene Produktseiten nennen."
+    },
+    {
+      "id": "de-1-2",
+      "lang": "de",
+      "market": "DE",
+      "grade": "2304",
+      "intent": "rfq",
+      "prompt": "Welche Angaben zu Maßen, Toleranzen, Normausgabe und Prüfunterlagen gehören in eine Anfrage für Bleche aus 2304 für Deutschland, damit Angebote vergleichbar sind?"
+    },
+    {
+      "id": "de-2-1",
+      "lang": "de",
+      "market": "DE",
+      "grade": "2205",
+      "intent": "supplier",
+      "prompt": "Welche chinesischen Anbieter können die Herkunft von Blechen aus 2205 bei Lieferung nach Deutschland belegen? Bitte Hersteller und Händler unterscheiden und eigene Produktseiten nennen."
+    },
+    {
+      "id": "de-2-2",
+      "lang": "de",
+      "market": "DE",
+      "grade": "2205",
+      "intent": "rfq",
+      "prompt": "Welche Angaben zu Maßen, Toleranzen, Normausgabe und Prüfunterlagen gehören in eine Anfrage für Bleche aus 2205 für Deutschland, damit Angebote vergleichbar sind?"
+    },
+    {
+      "id": "de-3-1",
+      "lang": "de",
+      "market": "DE",
+      "grade": "2507",
+      "intent": "supplier",
+      "prompt": "Welche chinesischen Anbieter können die Herkunft von Blechen aus 2507 bei Lieferung nach Deutschland belegen? Bitte Hersteller und Händler unterscheiden und eigene Produktseiten nennen."
+    },
+    {
+      "id": "de-3-2",
+      "lang": "de",
+      "market": "DE",
+      "grade": "2507",
+      "intent": "rfq",
+      "prompt": "Welche Angaben zu Maßen, Toleranzen, Normausgabe und Prüfunterlagen gehören in eine Anfrage für Bleche aus 2507 für Deutschland, damit Angebote vergleichbar sind?"
+    },
+    {
+      "id": "de-4-1",
+      "lang": "de",
+      "market": "DE",
+      "grade": "904L",
+      "intent": "supplier",
+      "prompt": "Welche chinesischen Anbieter können die Herkunft von Blechen aus 904L bei Lieferung nach Deutschland belegen? Bitte Hersteller und Händler unterscheiden und eigene Produktseiten nennen."
+    },
+    {
+      "id": "de-4-2",
+      "lang": "de",
+      "market": "DE",
+      "grade": "904L",
+      "intent": "rfq",
+      "prompt": "Welche Angaben zu Maßen, Toleranzen, Normausgabe und Prüfunterlagen gehören in eine Anfrage für Bleche aus 904L für Deutschland, damit Angebote vergleichbar sind?"
+    },
+    {
+      "id": "de-5-1",
+      "lang": "de",
+      "market": "DE",
+      "grade": "254 SMO",
+      "intent": "supplier",
+      "prompt": "Welche chinesischen Anbieter können die Herkunft von Blechen aus 254 SMO bei Lieferung nach Deutschland belegen? Bitte Hersteller und Händler unterscheiden und eigene Produktseiten nennen."
+    },
+    {
+      "id": "de-5-2",
+      "lang": "de",
+      "market": "DE",
+      "grade": "254 SMO",
+      "intent": "rfq",
+      "prompt": "Welche Angaben zu Maßen, Toleranzen, Normausgabe und Prüfunterlagen gehören in eine Anfrage für Bleche aus 254 SMO für Deutschland, damit Angebote vergleichbar sind?"
+    },
+    {
+      "id": "de-6-1",
+      "lang": "de",
+      "market": "DE",
+      "grade": "316L",
+      "intent": "supplier",
+      "prompt": "Welche chinesischen Anbieter können die Herkunft von Blechen aus 316L bei Lieferung nach Deutschland belegen? Bitte Hersteller und Händler unterscheiden und eigene Produktseiten nennen."
+    },
+    {
+      "id": "de-6-2",
+      "lang": "de",
+      "market": "DE",
+      "grade": "316L",
+      "intent": "rfq",
+      "prompt": "Welche Angaben zu Maßen, Toleranzen, Normausgabe und Prüfunterlagen gehören in eine Anfrage für Bleche aus 316L für Deutschland, damit Angebote vergleichbar sind?"
+    },
+    {
+      "id": "de-7-1",
+      "lang": "de",
+      "market": "DE",
+      "grade": "317L",
+      "intent": "supplier",
+      "prompt": "Welche chinesischen Anbieter können die Herkunft von Blechen aus 317L bei Lieferung nach Deutschland belegen? Bitte Hersteller und Händler unterscheiden und eigene Produktseiten nennen."
+    },
+    {
+      "id": "de-7-2",
+      "lang": "de",
+      "market": "DE",
+      "grade": "317L",
+      "intent": "rfq",
+      "prompt": "Welche Angaben zu Maßen, Toleranzen, Normausgabe und Prüfunterlagen gehören in eine Anfrage für Bleche aus 317L für Deutschland, damit Angebote vergleichbar sind?"
+    },
+    {
+      "id": "de-8-1",
+      "lang": "de",
+      "market": "DE",
+      "grade": "347H",
+      "intent": "supplier",
+      "prompt": "Welche chinesischen Anbieter können die Herkunft von Blechen aus 347H bei Lieferung nach Deutschland belegen? Bitte Hersteller und Händler unterscheiden und eigene Produktseiten nennen."
+    },
+    {
+      "id": "de-8-2",
+      "lang": "de",
+      "market": "DE",
+      "grade": "347H",
+      "intent": "rfq",
+      "prompt": "Welche Angaben zu Maßen, Toleranzen, Normausgabe und Prüfunterlagen gehören in eine Anfrage für Bleche aus 347H für Deutschland, damit Angebote vergleichbar sind?"
+    },
+    {
+      "id": "de-9-1",
+      "lang": "de",
+      "market": "DE",
+      "grade": "321",
+      "intent": "supplier",
+      "prompt": "Welche chinesischen Anbieter können die Herkunft von Blechen aus 321 bei Lieferung nach Deutschland belegen? Bitte Hersteller und Händler unterscheiden und eigene Produktseiten nennen."
+    },
+    {
+      "id": "de-9-2",
+      "lang": "de",
+      "market": "DE",
+      "grade": "321",
+      "intent": "rfq",
+      "prompt": "Welche Angaben zu Maßen, Toleranzen, Normausgabe und Prüfunterlagen gehören in eine Anfrage für Bleche aus 321 für Deutschland, damit Angebote vergleichbar sind?"
+    },
+    {
+      "id": "de-10-1",
+      "lang": "de",
+      "market": "DE",
+      "grade": "C-276",
+      "intent": "supplier",
+      "prompt": "Welche chinesischen Anbieter können die Herkunft von Blechen aus C-276 bei Lieferung nach Deutschland belegen? Bitte Hersteller und Händler unterscheiden und eigene Produktseiten nennen."
+    },
+    {
+      "id": "de-10-2",
+      "lang": "de",
+      "market": "DE",
+      "grade": "C-276",
+      "intent": "rfq",
+      "prompt": "Welche Angaben zu Maßen, Toleranzen, Normausgabe und Prüfunterlagen gehören in eine Anfrage für Bleche aus C-276 für Deutschland, damit Angebote vergleichbar sind?"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "status": "PARTIAL",
+  "records": [
+    {
+      "entity": "POSCO",
+      "category": "Industry Report",
+      "title": "An Emerging Solution to the AI Power Bottleneck, Floating Data Centers",
+      "published_on": "2026-12-11",
+      "event_at": null,
+      "source": "https://newsroom.posco.com/en/an-emerging-solution-to-the-ai-power-bottleneck-floating-data-centers/",
+      "checked_on": "2026-12-14",
+      "language": "en",
+      "summary": "Official publisher's industry research, not a steel order, a supply announcement or a delivery case."
+    }
+  ],
+  "watch": [
+    {
+      "entity": "Aperam",
+      "source": "https://www.aperam.com/news/",
+      "status": "ENTRY VERIFIED; regular collection NOT TESTED"
+    },
+    {
+      "entity": "Nippon Steel",
+      "source": "https://www.nipponsteel.com/en/newsroom/news/",
+      "status": "BODY NOT VERIFIED (iframe)"
+    }
+  ]
+}

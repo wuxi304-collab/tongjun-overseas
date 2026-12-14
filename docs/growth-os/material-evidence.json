@@ -1,0 +1,49 @@
+{
+  "status": "PARTIAL",
+  "verified_date": "2026-12-14",
+  "technical_review": "NOT VERIFIED",
+  "supply_capability": null,
+  "records": [
+    {
+      "grade": "2304",
+      "uns": [
+        "S32304"
+      ],
+      "en": "1.4362",
+      "source": "https://www.alleima.com/en/products/tube-pipe/approvals-and-standards/pressure-equipment-approvals/",
+      "scope": "Alleima tube and pipe reference; not plate approval or proof of dual certification",
+      "tested_sourcing": null
+    },
+    {
+      "grade": "2205",
+      "uns": [
+        "S31803",
+        "S32205"
+      ],
+      "en": "1.4462",
+      "source": "https://www.alleima.com/en/products/tube-pipe/approvals-and-standards/pressure-equipment-approvals/",
+      "scope": "Alleima tube and pipe reference; not plate approval or proof of dual certification",
+      "tested_sourcing": null
+    },
+    {
+      "grade": "2507",
+      "uns": [
+        "S32750"
+      ],
+      "en": "1.4410",
+      "source": "https://www.alleima.com/en/products/tube-pipe/approvals-and-standards/pressure-equipment-approvals/",
+      "scope": "Alleima tube and pipe reference; not plate approval or proof of dual certification",
+      "tested_sourcing": null
+    },
+    {
+      "grade": "254 SMO",
+      "uns": [
+        "S31254"
+      ],
+      "en": "1.4547",
+      "source": "https://otke-cdn.outokumpu.com/-/media/files/products/ultra/outokumpu_ultra_range_datasheet.pdf",
+      "scope": "Outokumpu Ultra reference; no inventory or equivalence decision",
+      "tested_sourcing": null
+    }
+  ]
+}
