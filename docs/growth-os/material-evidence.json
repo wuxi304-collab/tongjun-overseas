@@ -127,6 +127,120 @@
       "technical_review": "NOT VERIFIED",
       "tested_sourcing": null,
       "scope": "Alleima 8R40 publishes TP347 and TP347H designations; not evidence of dual certification or plate."
+    },
+    {
+      "evidence_id": "OUTO-QP-2304",
+      "grade": "2304",
+      "uns": [
+        "S32304"
+      ],
+      "en": "1.4362",
+      "mill": "Outokumpu",
+      "manufacturer_designation": "Forta DX 2304",
+      "form": "quarto plate",
+      "source": "https://otke-cdn.outokumpu.com/-/media/files/products/flat-products/outokumpu-quarto-plate-product-and-dimension-program.pdf?modified=20240117070553&revision=bf8b3d87-93ff-4896-a5a3-8646eaf8c4ab",
+      "source_section": "Tables 12 and 13",
+      "scope": "Forta DX 2304 is the scoped brand variant. Do not merge properties with the separately listed Forta EDX 2304.",
+      "standards_listed_on_source": [],
+      "edition": null,
+      "dimension_range": null,
+      "tested_sourcing": null,
+      "mill_authorization": null,
+      "verified_date": "2026-12-14",
+      "evidence_status": "MANUFACTURER_REFERENCE",
+      "technical_review": "NOT VERIFIED"
+    },
+    {
+      "evidence_id": "OUTO-QP-2205",
+      "grade": "2205",
+      "uns": [
+        "S31803",
+        "S32205"
+      ],
+      "en": "1.4462",
+      "mill": "Outokumpu",
+      "manufacturer_designation": "Forta DX 2205",
+      "form": "quarto plate",
+      "source": "https://otke-cdn.outokumpu.com/-/media/files/products/flat-products/outokumpu-quarto-plate-product-and-dimension-program.pdf?modified=20240117070553&revision=bf8b3d87-93ff-4896-a5a3-8646eaf8c4ab",
+      "source_section": "Tables 12 and 13; footnote to Table 12",
+      "scope": "The table lists S31803 and notes S32205 separately available. No automatic equivalence or dual certification; check exact UNS and the mill test certificate.",
+      "standards_listed_on_source": [],
+      "edition": null,
+      "dimension_range": null,
+      "tested_sourcing": null,
+      "mill_authorization": null,
+      "verified_date": "2026-12-14",
+      "evidence_status": "MANUFACTURER_REFERENCE",
+      "technical_review": "NOT VERIFIED"
+    },
+    {
+      "evidence_id": "OUTO-QP-2507",
+      "grade": "2507",
+      "uns": [
+        "S32750"
+      ],
+      "en": "1.4410",
+      "mill": "Outokumpu",
+      "manufacturer_designation": "Forta SDX 2507",
+      "form": "quarto plate",
+      "source": "https://otke-cdn.outokumpu.com/-/media/files/products/flat-products/outokumpu-quarto-plate-product-and-dimension-program.pdf?modified=20240117070553&revision=bf8b3d87-93ff-4896-a5a3-8646eaf8c4ab",
+      "source_section": "Table 12 and the Forta SDX 2507 dimension table",
+      "scope": "Do not apply to tubes, bars, another mill or order approval.",
+      "standards_listed_on_source": [],
+      "edition": null,
+      "dimension_range": null,
+      "tested_sourcing": null,
+      "mill_authorization": null,
+      "verified_date": "2026-12-14",
+      "evidence_status": "MANUFACTURER_REFERENCE",
+      "technical_review": "NOT VERIFIED"
+    },
+    {
+      "evidence_id": "OUTO-QP-254SMO",
+      "grade": "254 SMO",
+      "uns": [
+        "S31254"
+      ],
+      "en": "1.4547",
+      "mill": "Outokumpu",
+      "manufacturer_designation": "Ultra 254 SMO",
+      "form": "quarto plate",
+      "source": "https://otke-cdn.outokumpu.com/-/media/files/products/flat-products/outokumpu-quarto-plate-product-and-dimension-program.pdf?modified=20240117070553&revision=bf8b3d87-93ff-4896-a5a3-8646eaf8c4ab",
+      "source_section": "Ultra grade table and Table 18",
+      "scope": "Dimensions depend on the combination of thickness and width; no universal maximum or stock is stated here.",
+      "standards_listed_on_source": [],
+      "edition": null,
+      "dimension_range": null,
+      "tested_sourcing": null,
+      "mill_authorization": null,
+      "verified_date": "2026-12-14",
+      "evidence_status": "MANUFACTURER_REFERENCE",
+      "technical_review": "NOT VERIFIED"
+    },
+    {
+      "evidence_id": "HAYNES-PL-C276",
+      "grade": "C-276",
+      "uns": [
+        "N10276"
+      ],
+      "en": null,
+      "mill": "Haynes International",
+      "manufacturer_designation": "HASTELLOY C-276",
+      "form": "plate",
+      "source": "https://haynesintl.com/en/alloys/alloy-portfolio/corrosion-resistant-alloys/hastelloy-c-276/",
+      "source_section": "Specifications and Codes; Sheet, Plate & Strip row",
+      "standards_listed_on_source": [
+        "ASTM B575",
+        "ASME SB-575"
+      ],
+      "scope": "Scoped to the plate row, not the different bar and pipe entries and not proof of blanket code compliance.",
+      "edition": null,
+      "dimension_range": null,
+      "tested_sourcing": null,
+      "mill_authorization": null,
+      "verified_date": "2026-12-14",
+      "evidence_status": "MANUFACTURER_REFERENCE",
+      "technical_review": "NOT VERIFIED"
     }
   ]
 }
