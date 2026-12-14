@@ -1,0 +1,303 @@
+{
+  "status": "PARTIAL",
+  "source": "https://github.com/jsdelivr/globalping/blob/master/public/v1/spec.yaml",
+  "scope": "One provider-labelled public probe per requested country, not population-wide uptime. HEAD does not run JavaScript or submit RFQ.",
+  "rows": [
+    {
+      "requested_country": "CN",
+      "requested_method": "HTTPS HEAD /",
+      "target": "exoticalloycn.com",
+      "observed_at_utc": "2026-12-14T04:38:37.289489+00:00",
+      "measurement_id": "2wjiXB7RSBd7svj7P00021gKU",
+      "measurement_status": "finished",
+      "providers": [
+        {
+          "country": "CN",
+          "city": "Shenzhen",
+          "asn": 37963,
+          "network": "Hangzhou Alibaba Advertising",
+          "status": "finished",
+          "http_status": 200,
+          "http_status_text": "OK",
+          "tls": {
+            "authorized": true,
+            "protocol": "TLSv1.3",
+            "cipherName": "TLS_AES_256_GCM_SHA384",
+            "createdAt": "2026-12-14T01:46:21.000Z",
+            "expiresAt": "2027-03-14T01:46:20.000Z",
+            "issuer": {
+              "C": "US",
+              "O": "Let's Encrypt",
+              "CN": "YE2"
+            },
+            "subject": {
+              "CN": "exoticalloycn.com",
+              "alt": "DNS:exoticalloycn.com, DNS:www.exoticalloycn.com"
+            },
+            "keyType": "EC",
+            "keyBits": 256,
+            "serialNumber": "05:9F:84:40:41:AA:24:D9:E7:01:8E:44:F6:40:BC:A6:02:E0",
+            "fingerprint256": "59:A1:82:25:CC:F9:45:04:9B:4A:EC:8B:E8:03:9B:1E:57:8E:08:88:D3:7C:11:74:2A:3D:E0:A8:A7:B7:DD:C8"
+          },
+          "timings": {
+            "total": 183,
+            "dns": 83,
+            "tcp": 31,
+            "tls": 37,
+            "firstByte": 32,
+            "download": 0
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "requested_country": "US",
+      "requested_method": "HTTPS HEAD /",
+      "target": "exoticalloycn.com",
+      "observed_at_utc": "2026-12-14T04:38:37.290164+00:00",
+      "measurement_id": "2yLsO30mOEAWBNd9l00021gKU",
+      "measurement_status": "finished",
+      "providers": [
+        {
+          "country": "US",
+          "city": "Los Angeles",
+          "asn": 36352,
+          "network": "HostPapa",
+          "status": "failed",
+          "http_status": null,
+          "http_status_text": null,
+          "tls": null,
+          "timings": {
+            "total": 414,
+            "dns": 66,
+            "tcp": 172,
+            "tls": null,
+            "firstByte": null,
+            "download": null
+          },
+          "error": "read ECONNRESET"
+        }
+      ]
+    },
+    {
+      "requested_country": "DE",
+      "requested_method": "HTTPS HEAD /",
+      "target": "exoticalloycn.com",
+      "observed_at_utc": "2026-12-14T04:38:37.290694+00:00",
+      "measurement_id": "26LQKkzL3A7jvV6qW00021gKU",
+      "measurement_status": "finished",
+      "providers": [
+        {
+          "country": "DE",
+          "city": "Falkenstein",
+          "asn": 24940,
+          "network": "Hetzner Online",
+          "status": "failed",
+          "http_status": null,
+          "http_status_text": null,
+          "tls": null,
+          "timings": {
+            "total": 452,
+            "dns": 34,
+            "tcp": 207,
+            "tls": null,
+            "firstByte": null,
+            "download": null
+          },
+          "error": "read ECONNRESET"
+        }
+      ]
+    },
+    {
+      "requested_country": "GB",
+      "requested_method": "HTTPS HEAD /",
+      "target": "exoticalloycn.com",
+      "observed_at_utc": "2026-12-14T04:38:37.291118+00:00",
+      "measurement_id": "2IlOg7isL9dPygqum00021gKU",
+      "measurement_status": "finished",
+      "providers": [
+        {
+          "country": "GB",
+          "city": "London",
+          "asn": 16276,
+          "network": "OVH",
+          "status": "failed",
+          "http_status": null,
+          "http_status_text": null,
+          "tls": null,
+          "timings": {
+            "total": 886,
+            "dns": 509,
+            "tcp": 189,
+            "tls": null,
+            "firstByte": null,
+            "download": null
+          },
+          "error": "read ECONNRESET"
+        }
+      ]
+    },
+    {
+      "requested_country": "JP",
+      "requested_method": "HTTPS HEAD /",
+      "target": "exoticalloycn.com",
+      "observed_at_utc": "2026-12-14T04:38:40.463648+00:00",
+      "measurement_id": "2uhGNHOCjNM3yUTkI00021gKU",
+      "measurement_status": "finished",
+      "providers": [
+        {
+          "country": "JP",
+          "city": "Tokyo",
+          "asn": 31898,
+          "network": "Oracle",
+          "status": "failed",
+          "http_status": null,
+          "http_status_text": null,
+          "tls": null,
+          "timings": {
+            "total": 840,
+            "dns": 550,
+            "tcp": 185,
+            "tls": null,
+            "firstByte": null,
+            "download": null
+          },
+          "error": "read ECONNRESET"
+        }
+      ]
+    },
+    {
+      "requested_country": "KR",
+      "requested_method": "HTTPS HEAD /",
+      "target": "exoticalloycn.com",
+      "observed_at_utc": "2026-12-14T04:38:43.435577+00:00",
+      "measurement_id": "2L5pesNSu55YJvnjK00021gKU",
+      "measurement_status": "finished",
+      "providers": [
+        {
+          "country": "KR",
+          "city": "Chuncheon",
+          "asn": 31898,
+          "network": "Oracle",
+          "status": "failed",
+          "http_status": null,
+          "http_status_text": null,
+          "tls": null,
+          "timings": {
+            "total": 466,
+            "dns": 350,
+            "tcp": 58,
+            "tls": null,
+            "firstByte": null,
+            "download": null
+          },
+          "error": "read ECONNRESET"
+        }
+      ]
+    },
+    {
+      "requested_country": "VN",
+      "requested_method": "HTTPS HEAD /",
+      "target": "exoticalloycn.com",
+      "observed_at_utc": "2026-12-14T04:38:43.635670+00:00",
+      "measurement_id": "2Pe7wL4IjrobGDXAU00021gKU",
+      "measurement_status": "finished",
+      "providers": [
+        {
+          "country": "VN",
+          "city": "Hanoi",
+          "asn": 63734,
+          "network": "365 Online technology",
+          "status": "failed",
+          "http_status": null,
+          "http_status_text": null,
+          "tls": null,
+          "timings": {
+            "total": 2827,
+            "dns": 131,
+            "tcp": 1270,
+            "tls": null,
+            "firstByte": null,
+            "download": null
+          },
+          "error": "read ECONNRESET"
+        }
+      ]
+    },
+    {
+      "requested_country": "IN",
+      "requested_method": "HTTPS HEAD /",
+      "target": "exoticalloycn.com",
+      "observed_at_utc": "2026-12-14T04:38:43.667872+00:00",
+      "measurement_id": "2089G34kH90sWGGOT00021gKU",
+      "measurement_status": "finished",
+      "providers": [
+        {
+          "country": "IN",
+          "city": "Mumbai",
+          "asn": 31898,
+          "network": "Oracle",
+          "status": "failed",
+          "http_status": null,
+          "http_status_text": null,
+          "tls": null,
+          "timings": {
+            "total": 1734,
+            "dns": 1090,
+            "tcp": 322,
+            "tls": null,
+            "firstByte": null,
+            "download": null
+          },
+          "error": "read ECONNRESET"
+        }
+      ]
+    },
+    {
+      "requested_country": "SG",
+      "requested_method": "HTTPS HEAD /",
+      "target": "exoticalloycn.com",
+      "observed_at_utc": "2026-12-14T04:38:45.932049+00:00",
+      "measurement_id": "2U4E5jRzfEdyZ8pjU00021gKU",
+      "measurement_status": "finished",
+      "providers": [
+        {
+          "country": "SG",
+          "city": "Singapore",
+          "asn": 59253,
+          "network": "LeaseWeb",
+          "status": "failed",
+          "http_status": null,
+          "http_status_text": null,
+          "tls": null,
+          "timings": {
+            "total": 1029,
+            "dns": 354,
+            "tcp": 337,
+            "tls": null,
+            "firstByte": null,
+            "download": null
+          },
+          "error": "read ECONNRESET"
+        }
+      ]
+    },
+    {
+      "requested_country": "AE",
+      "requested_method": "HTTPS HEAD /",
+      "target": "exoticalloycn.com",
+      "observed_at_utc": "2026-12-14T04:38:48.444880+00:00",
+      "measurement_id": "2sjQxNvy4F5dFneIy00021gKU",
+      "api_error": "<urlopen error timed out>"
+    },
+    {
+      "requested_country": "SA",
+      "requested_method": "HTTPS HEAD /",
+      "target": "exoticalloycn.com",
+      "observed_at_utc": "2026-12-14T04:38:48.448708+00:00",
+      "measurement_id": "2zdwXKitsJSUD8rxg00021gKU",
+      "api_error": "<urlopen error timed out>"
+    }
+  ]
+}

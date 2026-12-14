@@ -44,6 +44,89 @@
       "source": "https://otke-cdn.outokumpu.com/-/media/files/products/ultra/outokumpu_ultra_range_datasheet.pdf",
       "scope": "Outokumpu Ultra reference; no inventory or equivalence decision",
       "tested_sourcing": null
+    },
+    {
+      "grade": "316L",
+      "uns": [
+        "S31603"
+      ],
+      "standards_listed_on_source": [
+        "ASTM A240",
+        "ASME SA-240"
+      ],
+      "form": "plate",
+      "source": "https://www.atimaterials.com/Products/ati-316l",
+      "verified_date": "2026-12-14",
+      "edition": null,
+      "technical_review": "NOT VERIFIED",
+      "tested_sourcing": null,
+      "scope": "ATI product page lists these standards for its plate; not a statement that Tongjun can supply or all grades are accepted for each end use."
+    },
+    {
+      "grade": "317L",
+      "uns": [
+        "S31703"
+      ],
+      "standards_listed_on_source": [
+        "ASTM A240",
+        "ASME SA-240"
+      ],
+      "form": "plate",
+      "source": "https://www.atimaterials.com/Products/Pages/ati-317l.aspx",
+      "verified_date": "2026-12-14",
+      "edition": null,
+      "technical_review": "NOT VERIFIED",
+      "tested_sourcing": null,
+      "scope": "ATI product page lists these standards for its plate; not a statement that Tongjun can supply or all grades are accepted for each end use."
+    },
+    {
+      "grade": "321",
+      "uns": [
+        "S32100"
+      ],
+      "standards_listed_on_source": [
+        "ASTM A240",
+        "ASME SA-240",
+        "AMS 5510"
+      ],
+      "form": "plate",
+      "source": "https://www.atimaterials.com/Products/Pages/ati-321.aspx",
+      "verified_date": "2026-12-14",
+      "edition": null,
+      "technical_review": "NOT VERIFIED",
+      "tested_sourcing": null,
+      "scope": "ATI product page lists these standards for its plate; not a statement that Tongjun can supply or all grades are accepted for each end use."
+    },
+    {
+      "grade": "904L",
+      "uns": [
+        "N08904"
+      ],
+      "standards_listed_on_source": [
+        "ASTM A240",
+        "ASME SB-625"
+      ],
+      "form": "plate",
+      "source": "https://www.atimaterials.com/Products/Pages/ati-904l.aspx",
+      "verified_date": "2026-12-14",
+      "edition": null,
+      "technical_review": "NOT VERIFIED",
+      "tested_sourcing": null,
+      "scope": "ATI product page lists these standards for its plate; not a statement that Tongjun can supply or all grades are accepted for each end use."
+    },
+    {
+      "grade": "347H",
+      "uns": [
+        "S34709"
+      ],
+      "standards_listed_on_source": [],
+      "form": "seamless tube only",
+      "source": "https://www.alleima.com/contentassets/d25ddaa375cc403e89a8f04fb87a4ec4/datasheet-alleima-8r40-en-v2025-05-09-0638-version-1.pdf/download#page=1",
+      "verified_date": "2026-12-14",
+      "edition": null,
+      "technical_review": "NOT VERIFIED",
+      "tested_sourcing": null,
+      "scope": "Alleima 8R40 publishes TP347 and TP347H designations; not evidence of dual certification or plate."
     }
   ]
 }

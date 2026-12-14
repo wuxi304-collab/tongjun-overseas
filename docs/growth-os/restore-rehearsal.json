@@ -1,0 +1,123 @@
+{
+  "status": "PASS",
+  "scope": "isolated loopback exercise; production recovery NOT TESTED",
+  "checked_at_utc": "2026-12-14T04:37:53.165643+00:00",
+  "backup_archive_ephemeral_sha256": "d66819d26545442e7cc0156698af81c01e9d58ad2bf658297cbefee65f98a1a0",
+  "baseline_files": 76,
+  "candidate_files": 106,
+  "source_commit": "652ac28f6ef36dad5821694a76f6ca401ee1bb5b",
+  "loaded_overlay": "R15.26-i18n.1",
+  "checks": {
+    "baseline_http": {
+      "index.html": [
+        200,
+        "c5e49c277c7400a5af110c9085024ce8aaefc8ea186bc68085dbce97b146a46c"
+      ],
+      "assets/site.js": [
+        200,
+        "8ab0143f40799aa4a92cd2c3a3fb826944488de63ec9ae34b0808a73fb722554"
+      ],
+      "rfq.html": [
+        200,
+        "9d9bff95efa6d6dd357732f8136af6f76595487b843506ae9a58c65250d84777"
+      ],
+      ".well-known/release.json": [
+        200,
+        "1b6fdac512c07e7ae5f6e5e6445856cc2345b80e04142b561f8b987dbc9dbaa6"
+      ],
+      "sitemap.xml": [
+        200,
+        "8aa59e2504cfe8c9561a8f9e4925b59841425e3805e9db00cf4852ee383410eb"
+      ]
+    },
+    "candidate_http": {
+      "index.html": [
+        200,
+        "37bda3647d0fb22b4f06c76cd3d6b7c46adbdabc87a206ac6e7ceba8c1667e6d"
+      ],
+      "assets/site.js": [
+        200,
+        "8ab0143f40799aa4a92cd2c3a3fb826944488de63ec9ae34b0808a73fb722554"
+      ],
+      "rfq.html": [
+        200,
+        "7455589fe00226b2519c10a021fd32d2703308e30098ccf23e2003d74a0a577e"
+      ],
+      ".well-known/release.json": [
+        200,
+        "d88c37cdca110d49b5138dd4896029e7dabdca21f5eb03ea985c860613990267"
+      ],
+      "sitemap.xml": [
+        200,
+        "621ee4199941857604f55599dfa0116b0f7b3a0cbc3ced7e0589da210f0794e1"
+      ]
+    },
+    "candidate_failure_injected": {
+      "index.html": [
+        200,
+        "37bda3647d0fb22b4f06c76cd3d6b7c46adbdabc87a206ac6e7ceba8c1667e6d"
+      ],
+      "assets/site.js": [
+        404,
+        null
+      ],
+      "rfq.html": [
+        200,
+        "7455589fe00226b2519c10a021fd32d2703308e30098ccf23e2003d74a0a577e"
+      ],
+      ".well-known/release.json": [
+        200,
+        "d88c37cdca110d49b5138dd4896029e7dabdca21f5eb03ea985c860613990267"
+      ],
+      "sitemap.xml": [
+        200,
+        "621ee4199941857604f55599dfa0116b0f7b3a0cbc3ced7e0589da210f0794e1"
+      ]
+    },
+    "pointer_rollback": {
+      "index.html": [
+        200,
+        "c5e49c277c7400a5af110c9085024ce8aaefc8ea186bc68085dbce97b146a46c"
+      ],
+      "assets/site.js": [
+        200,
+        "8ab0143f40799aa4a92cd2c3a3fb826944488de63ec9ae34b0808a73fb722554"
+      ],
+      "rfq.html": [
+        200,
+        "9d9bff95efa6d6dd357732f8136af6f76595487b843506ae9a58c65250d84777"
+      ],
+      ".well-known/release.json": [
+        200,
+        "1b6fdac512c07e7ae5f6e5e6445856cc2345b80e04142b561f8b987dbc9dbaa6"
+      ],
+      "sitemap.xml": [
+        200,
+        "8aa59e2504cfe8c9561a8f9e4925b59841425e3805e9db00cf4852ee383410eb"
+      ]
+    },
+    "restored_archive_http": {
+      "index.html": [
+        200,
+        "c5e49c277c7400a5af110c9085024ce8aaefc8ea186bc68085dbce97b146a46c"
+      ],
+      "assets/site.js": [
+        200,
+        "8ab0143f40799aa4a92cd2c3a3fb826944488de63ec9ae34b0808a73fb722554"
+      ],
+      "rfq.html": [
+        200,
+        "9d9bff95efa6d6dd357732f8136af6f76595487b843506ae9a58c65250d84777"
+      ],
+      ".well-known/release.json": [
+        200,
+        "1b6fdac512c07e7ae5f6e5e6445856cc2345b80e04142b561f8b987dbc9dbaa6"
+      ],
+      "sitemap.xml": [
+        200,
+        "8aa59e2504cfe8c9561a8f9e4925b59841425e3805e9db00cf4852ee383410eb"
+      ]
+    },
+    "full_archive_same_manifest": true
+  }
+}

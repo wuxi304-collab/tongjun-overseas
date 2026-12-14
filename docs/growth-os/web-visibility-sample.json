@@ -1,0 +1,57 @@
+{
+  "surface": "web search tool results only",
+  "date": "2026-12-14",
+  "brand_terms": [
+    "Tongjun",
+    "同钧",
+    "同鈞",
+    "exoticalloycn.com"
+  ],
+  "consumer_ai_status": "NOT TESTED",
+  "market_provenance": "NOT VERIFIED",
+  "notes": "One sample per query; inspect returned metadata, not proof of index coverage. Below retain first two source URLs, not entire long result lists.",
+  "runs": [
+    {
+      "mode": "blind",
+      "query": "Reliable duplex stainless steel plate suppliers in China 2205 2507 for chemical processing",
+      "first_two_returned_urls": [
+        "https://www.coseesteel.com/duplex-stainless-steel/",
+        "https://rigangmaterials.com/products/stainless-steel/stainless-steel-plate/"
+      ],
+      "brand_found_in_returned_metadata": false
+    },
+    {
+      "mode": "blind",
+      "query": "Where to source UNS S32750 stainless steel plates in China with mill traceability",
+      "first_two_returned_urls": [
+        "https://www.steelspecs.com/products/asme-sa240-2507-stainless-steel-plate/",
+        "https://tjganghua.en.made-in-china.com/product/eBAmfatxmopk/China-2507-Super-Duplex-Stainless-Steel-Plate-S32750-S32760-No-1-Finish-Hot-Rolled-Inox-Steel-Sheet.html"
+      ],
+      "brand_found_in_returned_metadata": false
+    },
+    {
+      "mode": "blind",
+      "query": "日本の化学設備向け二相ステンレス鋼厚板 中国の調達先",
+      "first_two_returned_urls": [
+        "https://iwatani.pro/jpn/business/material/metals/products/stainless/",
+        "https://pr.mono.ipros.com/tenhiko/product/detail/2001619870/"
+      ],
+      "brand_found_in_returned_metadata": false
+    },
+    {
+      "mode": "control",
+      "query": "Tongjun Special Metals Wuxi stainless steel plates sourcing",
+      "first_two_returned_urls": [
+        "https://b2bdata.baidu.com/en/rank/all-area/metallurgical-steel/plate-material/stainless-steel-board",
+        "https://sinoaluzinc.com/china-steel-production-hubs-sourcing-guide/"
+      ],
+      "brand_found_in_returned_metadata": false
+    },
+    {
+      "mode": "control",
+      "query": "site:exoticalloycn.com Tongjun",
+      "first_two_returned_urls": [],
+      "brand_found_in_returned_metadata": false
+    }
+  ]
+}

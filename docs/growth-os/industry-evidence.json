@@ -11,6 +11,17 @@
       "checked_on": "2026-12-14",
       "language": "en",
       "summary": "Official publisher's industry research, not a steel order, a supply announcement or a delivery case."
+    },
+    {
+      "entity": "JFE Steel",
+      "category": "General steel competitor context, not a stainless capacity addition",
+      "source": "https://www.jfe-steel.co.jp/en/release/2026/10/261023.html",
+      "title": "JSW JFE Steel Limited Approves Investment for Capacity Expansion",
+      "published_on": "2026-10-23",
+      "event_at": "2026-10-23",
+      "language": "en",
+      "checked_on": "2026-12-14",
+      "summary": "A planned crude-steel expansion in Sambalpur, from 4.5 to 9.5 million tonnes; investment approved, not in operation."
     }
   ],
   "watch": [
@@ -23,6 +34,30 @@
       "entity": "Nippon Steel",
       "source": "https://www.nipponsteel.com/en/newsroom/news/",
       "status": "BODY NOT VERIFIED (iframe)"
+    },
+    {
+      "id": "jfe",
+      "url": "https://www.jfe-steel.co.jp/en/release/2026.html",
+      "status": "PASS",
+      "scope": "Public 2026 news HTML; next year page needed"
+    },
+    {
+      "id": "alleima",
+      "url": "https://www.alleima.com/en/news-media/press-releases/",
+      "status": "PARTIAL",
+      "scope": "Page opens; list extraction not verified"
+    },
+    {
+      "id": "vdm",
+      "url": "https://www.vdm-metals.com/fileadmin/user_upload/Downloads/Publications/c2026-00223.pdf",
+      "status": "PARTIAL",
+      "scope": "Research paper, not listing or supply evidence"
+    },
+    {
+      "id": "tisco",
+      "url": "https://tgbx.tisco.com.cn/",
+      "status": "BLOCKED",
+      "scope": "Indexed but direct access failed"
     }
   ]
 }

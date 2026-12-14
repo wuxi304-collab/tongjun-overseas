@@ -1,0 +1,113 @@
+{
+  "observed_at_utc": "2026-12-14T04:39:39.851845+00:00",
+  "scope": "Independent repeat samples, no fix or national coverage claim. AE/SA poll existing measurement IDs only.",
+  "rows": [
+    {
+      "target": "exoticalloycn.com",
+      "country_requested": "US",
+      "probe_count_requested": 2,
+      "measurement_id": null,
+      "provider_api_error": "<urlopen error timed out>"
+    },
+    {
+      "target": "exoticalloycn.com",
+      "country_requested": "JP",
+      "probe_count_requested": 2,
+      "measurement_id": null,
+      "provider_api_error": "<urlopen error timed out>"
+    },
+    {
+      "target": "www.exoticalloycn.com",
+      "country_requested": "US",
+      "probe_count_requested": 2,
+      "measurement_id": null,
+      "provider_api_error": "<urlopen error timed out>"
+    },
+    {
+      "target": "www.exoticalloycn.com",
+      "country_requested": "DE",
+      "probe_count_requested": 2,
+      "measurement_id": null,
+      "provider_api_error": "<urlopen error timed out>"
+    },
+    {
+      "target": "www.exoticalloycn.com",
+      "country_requested": "CN",
+      "probe_count_requested": 2,
+      "measurement_id": "2pKenk1N0hFgHqXip00021gKV",
+      "measurement_state": "finished",
+      "observations": [
+        {
+          "probe": {
+            "country": "CN",
+            "city": "Shenzhen",
+            "network": "Hangzhou Alibaba Advertising",
+            "asn": 37963
+          },
+          "probe_status": "finished",
+          "http_status": 308,
+          "tls_verified_reported": true,
+          "resolved_address": "122.51.221.165",
+          "error": null
+        },
+        {
+          "probe": {
+            "country": "CN",
+            "city": "Guilin",
+            "network": "CHINA UNICOM China169 Backbone",
+            "asn": 4837
+          },
+          "probe_status": "failed",
+          "http_status": null,
+          "tls_verified_reported": null,
+          "resolved_address": "122.51.221.165",
+          "error": "read ECONNRESET"
+        }
+      ]
+    },
+    {
+      "target": "exoticalloycn.com",
+      "country_requested": "AE",
+      "probe_count_requested": 1,
+      "measurement_id": "2sjQxNvy4F5dFneIy00021gKU",
+      "measurement_state": "finished",
+      "observations": [
+        {
+          "probe": {
+            "country": "AE",
+            "city": "Dubai",
+            "network": "M247",
+            "asn": 9009
+          },
+          "probe_status": "failed",
+          "http_status": null,
+          "tls_verified_reported": null,
+          "resolved_address": "122.51.221.165",
+          "error": "read ECONNRESET"
+        }
+      ]
+    },
+    {
+      "target": "exoticalloycn.com",
+      "country_requested": "SA",
+      "probe_count_requested": 1,
+      "measurement_id": "2zdwXKitsJSUD8rxg00021gKU",
+      "measurement_state": "finished",
+      "observations": [
+        {
+          "probe": {
+            "country": "SA",
+            "city": "Riyadh",
+            "network": "HUAWEI CLOUDS",
+            "asn": 136907
+          },
+          "probe_status": "failed",
+          "http_status": null,
+          "tls_verified_reported": null,
+          "resolved_address": "122.51.221.165",
+          "error": "read ECONNRESET"
+        }
+      ]
+    }
+  ]
+}
