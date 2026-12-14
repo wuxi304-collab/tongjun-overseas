@@ -1,0 +1,1075 @@
+{
+  "checked_at_utc": "2026-12-14T07:22:23.379592+00:00",
+  "tested_candidate": "294b7a64e6e9bd303abd360772da0c8b0f2f4920",
+  "runtime": "headless Chromium 158.0.8127.0",
+  "scope": "Real built static files, loopback-only HTTP; no production, external requests or form POSTs. Desktop and emulated viewport, not physical devices.",
+  "pages": [
+    {
+      "width": 390,
+      "path": "/",
+      "status": 200,
+      "issues": [],
+      "lang": "en",
+      "title": "Special Metals.Precisely Sourced.",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": null,
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 390,
+      "path": "/about",
+      "status": 200,
+      "issues": [],
+      "lang": "en",
+      "title": "A sourcing desk built around material reality.",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": null,
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 390,
+      "path": "/heavy-plate",
+      "status": 200,
+      "issues": [],
+      "lang": "en",
+      "title": "Heavy & Extra-wide Plate",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": null,
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 390,
+      "path": "/nickel-alloys",
+      "status": 200,
+      "issues": [],
+      "lang": "en",
+      "title": "Nickel & Corrosion Alloys",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": null,
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 390,
+      "path": "/precision-strip",
+      "status": 200,
+      "issues": [],
+      "lang": "en",
+      "title": "Precision Strip & Foil",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": null,
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 390,
+      "path": "/quality",
+      "status": 200,
+      "issues": [],
+      "lang": "en",
+      "title": "Evidence travels with the material.",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": null,
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 390,
+      "path": "/rfq",
+      "status": 200,
+      "issues": [],
+      "lang": "en",
+      "title": "Send the requirement.We return the route.",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": null,
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 390,
+      "path": "/zh/",
+      "status": 200,
+      "issues": [],
+      "lang": "zh-CN",
+      "title": "特种金属，按规格寻源",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "同钧金属",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 390,
+      "path": "/zh/about",
+      "status": 200,
+      "issues": [],
+      "lang": "zh-CN",
+      "title": "关于同钧金属",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "同钧金属",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 390,
+      "path": "/zh/heavy-plate",
+      "status": 200,
+      "issues": [],
+      "lang": "zh-CN",
+      "title": "不锈钢厚板与超宽板采购",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "同钧金属",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 390,
+      "path": "/zh/nickel-alloys",
+      "status": 200,
+      "issues": [],
+      "lang": "zh-CN",
+      "title": "镍基与耐蚀合金采购",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "同钧金属",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 390,
+      "path": "/zh/precision-strip",
+      "status": 200,
+      "issues": [],
+      "lang": "zh-CN",
+      "title": "精密带材与箔材采购",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "同钧金属",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 390,
+      "path": "/zh/quality",
+      "status": 200,
+      "issues": [],
+      "lang": "zh-CN",
+      "title": "质量文件与材料追溯",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "同钧金属",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 390,
+      "path": "/zh/rfq",
+      "status": 200,
+      "issues": [],
+      "lang": "zh-CN",
+      "title": "提交采购询价",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "同钧金属",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 390,
+      "path": "/ko/",
+      "status": 200,
+      "issues": [],
+      "lang": "ko",
+      "title": "특수금속 조달, 사양 검토부터",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "동쥔 메탈테크",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 390,
+      "path": "/ko/about",
+      "status": 200,
+      "issues": [],
+      "lang": "ko",
+      "title": "동쥔 메탈테크 소개",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "동쥔 메탈테크",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 390,
+      "path": "/ko/heavy-plate",
+      "status": 200,
+      "issues": [],
+      "lang": "ko",
+      "title": "스테인리스 후판·광폭 판재",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "동쥔 메탈테크",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 390,
+      "path": "/ko/nickel-alloys",
+      "status": 200,
+      "issues": [],
+      "lang": "ko",
+      "title": "니켈 합금·내식 합금",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "동쥔 메탈테크",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 390,
+      "path": "/ko/precision-strip",
+      "status": 200,
+      "issues": [],
+      "lang": "ko",
+      "title": "정밀 스트립·박",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "동쥔 메탈테크",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 390,
+      "path": "/ko/quality",
+      "status": 200,
+      "issues": [],
+      "lang": "ko",
+      "title": "품질 문서·소재 추적성",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "동쥔 메탈테크",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 390,
+      "path": "/ko/rfq",
+      "status": 200,
+      "issues": [],
+      "lang": "ko",
+      "title": "기술 견적 문의",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "동쥔 메탈테크",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 390,
+      "path": "/ja/",
+      "status": 200,
+      "issues": [],
+      "lang": "ja",
+      "title": "特殊金属の調達・技術支援",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "トンジュン金属",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 390,
+      "path": "/ja/about",
+      "status": 200,
+      "issues": [],
+      "lang": "ja",
+      "title": "トンジュン金属について",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "トンジュン金属",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 390,
+      "path": "/ja/heavy-plate",
+      "status": 200,
+      "issues": [],
+      "lang": "ja",
+      "title": "ステンレス厚板・広幅材",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "トンジュン金属",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 390,
+      "path": "/ja/nickel-alloys",
+      "status": 200,
+      "issues": [],
+      "lang": "ja",
+      "title": "ニッケル合金の調達",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "トンジュン金属",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 390,
+      "path": "/ja/precision-strip",
+      "status": 200,
+      "issues": [],
+      "lang": "ja",
+      "title": "精密帯鋼・箔",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "トンジュン金属",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 390,
+      "path": "/ja/quality",
+      "status": 200,
+      "issues": [],
+      "lang": "ja",
+      "title": "品質・トレーサビリティ",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "トンジュン金属",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 390,
+      "path": "/ja/rfq",
+      "status": 200,
+      "issues": [],
+      "lang": "ja",
+      "title": "お見積もりのご相談",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "トンジュン金属",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 390,
+      "path": "/de/",
+      "status": 200,
+      "issues": [],
+      "lang": "de",
+      "title": "Spezialmetalle gezielt beschaffen",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "Tongjun Metal Tech",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 390,
+      "path": "/de/about",
+      "status": 200,
+      "issues": [],
+      "lang": "de",
+      "title": "Über Tongjun Metal Tech",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "Tongjun Metal Tech",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 390,
+      "path": "/de/heavy-plate",
+      "status": 200,
+      "issues": [],
+      "lang": "de",
+      "title": "Grobblech und Bleche in Sonderbreiten",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "Tongjun Metal Tech",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 390,
+      "path": "/de/nickel-alloys",
+      "status": 200,
+      "issues": [],
+      "lang": "de",
+      "title": "Nickel- und korrosionsbeständige Legierungen",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "Tongjun Metal Tech",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 390,
+      "path": "/de/precision-strip",
+      "status": 200,
+      "issues": [],
+      "lang": "de",
+      "title": "Präzisionsband und Metallfolie",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "Tongjun Metal Tech",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 390,
+      "path": "/de/quality",
+      "status": 200,
+      "issues": [],
+      "lang": "de",
+      "title": "Qualität und Rückverfolgbarkeit",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "Tongjun Metal Tech",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 390,
+      "path": "/de/rfq",
+      "status": 200,
+      "issues": [],
+      "lang": "de",
+      "title": "Technische Anfrage",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "Tongjun Metal Tech",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 1440,
+      "path": "/",
+      "status": 200,
+      "issues": [],
+      "lang": "en",
+      "title": "Special Metals.Precisely Sourced.",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": null,
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 1440,
+      "path": "/about",
+      "status": 200,
+      "issues": [],
+      "lang": "en",
+      "title": "A sourcing desk built around material reality.",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": null,
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 1440,
+      "path": "/heavy-plate",
+      "status": 200,
+      "issues": [],
+      "lang": "en",
+      "title": "Heavy & Extra-wide Plate",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": null,
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 1440,
+      "path": "/nickel-alloys",
+      "status": 200,
+      "issues": [],
+      "lang": "en",
+      "title": "Nickel & Corrosion Alloys",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": null,
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 1440,
+      "path": "/precision-strip",
+      "status": 200,
+      "issues": [],
+      "lang": "en",
+      "title": "Precision Strip & Foil",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": null,
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 1440,
+      "path": "/quality",
+      "status": 200,
+      "issues": [],
+      "lang": "en",
+      "title": "Evidence travels with the material.",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": null,
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 1440,
+      "path": "/rfq",
+      "status": 200,
+      "issues": [],
+      "lang": "en",
+      "title": "Send the requirement.We return the route.",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": null,
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 1440,
+      "path": "/zh/",
+      "status": 200,
+      "issues": [],
+      "lang": "zh-CN",
+      "title": "特种金属，按规格寻源",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "同钧金属",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 1440,
+      "path": "/zh/about",
+      "status": 200,
+      "issues": [],
+      "lang": "zh-CN",
+      "title": "关于同钧金属",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "同钧金属",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 1440,
+      "path": "/zh/heavy-plate",
+      "status": 200,
+      "issues": [],
+      "lang": "zh-CN",
+      "title": "不锈钢厚板与超宽板采购",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "同钧金属",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 1440,
+      "path": "/zh/nickel-alloys",
+      "status": 200,
+      "issues": [],
+      "lang": "zh-CN",
+      "title": "镍基与耐蚀合金采购",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "同钧金属",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 1440,
+      "path": "/zh/precision-strip",
+      "status": 200,
+      "issues": [],
+      "lang": "zh-CN",
+      "title": "精密带材与箔材采购",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "同钧金属",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 1440,
+      "path": "/zh/quality",
+      "status": 200,
+      "issues": [],
+      "lang": "zh-CN",
+      "title": "质量文件与材料追溯",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "同钧金属",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 1440,
+      "path": "/zh/rfq",
+      "status": 200,
+      "issues": [],
+      "lang": "zh-CN",
+      "title": "提交采购询价",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "同钧金属",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 1440,
+      "path": "/ko/",
+      "status": 200,
+      "issues": [],
+      "lang": "ko",
+      "title": "특수금속 조달, 사양 검토부터",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "동쥔 메탈테크",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 1440,
+      "path": "/ko/about",
+      "status": 200,
+      "issues": [],
+      "lang": "ko",
+      "title": "동쥔 메탈테크 소개",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "동쥔 메탈테크",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 1440,
+      "path": "/ko/heavy-plate",
+      "status": 200,
+      "issues": [],
+      "lang": "ko",
+      "title": "스테인리스 후판·광폭 판재",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "동쥔 메탈테크",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 1440,
+      "path": "/ko/nickel-alloys",
+      "status": 200,
+      "issues": [],
+      "lang": "ko",
+      "title": "니켈 합금·내식 합금",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "동쥔 메탈테크",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 1440,
+      "path": "/ko/precision-strip",
+      "status": 200,
+      "issues": [],
+      "lang": "ko",
+      "title": "정밀 스트립·박",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "동쥔 메탈테크",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 1440,
+      "path": "/ko/quality",
+      "status": 200,
+      "issues": [],
+      "lang": "ko",
+      "title": "품질 문서·소재 추적성",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "동쥔 메탈테크",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 1440,
+      "path": "/ko/rfq",
+      "status": 200,
+      "issues": [],
+      "lang": "ko",
+      "title": "기술 견적 문의",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "동쥔 메탈테크",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 1440,
+      "path": "/ja/",
+      "status": 200,
+      "issues": [],
+      "lang": "ja",
+      "title": "特殊金属の調達・技術支援",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "トンジュン金属",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 1440,
+      "path": "/ja/about",
+      "status": 200,
+      "issues": [],
+      "lang": "ja",
+      "title": "トンジュン金属について",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "トンジュン金属",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 1440,
+      "path": "/ja/heavy-plate",
+      "status": 200,
+      "issues": [],
+      "lang": "ja",
+      "title": "ステンレス厚板・広幅材",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "トンジュン金属",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 1440,
+      "path": "/ja/nickel-alloys",
+      "status": 200,
+      "issues": [],
+      "lang": "ja",
+      "title": "ニッケル合金の調達",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "トンジュン金属",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 1440,
+      "path": "/ja/precision-strip",
+      "status": 200,
+      "issues": [],
+      "lang": "ja",
+      "title": "精密帯鋼・箔",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "トンジュン金属",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 1440,
+      "path": "/ja/quality",
+      "status": 200,
+      "issues": [],
+      "lang": "ja",
+      "title": "品質・トレーサビリティ",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "トンジュン金属",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 1440,
+      "path": "/ja/rfq",
+      "status": 200,
+      "issues": [],
+      "lang": "ja",
+      "title": "お見積もりのご相談",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "トンジュン金属",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 1440,
+      "path": "/de/",
+      "status": 200,
+      "issues": [],
+      "lang": "de",
+      "title": "Spezialmetalle gezielt beschaffen",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "Tongjun Metal Tech",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 1440,
+      "path": "/de/about",
+      "status": 200,
+      "issues": [],
+      "lang": "de",
+      "title": "Über Tongjun Metal Tech",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "Tongjun Metal Tech",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 1440,
+      "path": "/de/heavy-plate",
+      "status": 200,
+      "issues": [],
+      "lang": "de",
+      "title": "Grobblech und Bleche in Sonderbreiten",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "Tongjun Metal Tech",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 1440,
+      "path": "/de/nickel-alloys",
+      "status": 200,
+      "issues": [],
+      "lang": "de",
+      "title": "Nickel- und korrosionsbeständige Legierungen",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "Tongjun Metal Tech",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 1440,
+      "path": "/de/precision-strip",
+      "status": 200,
+      "issues": [],
+      "lang": "de",
+      "title": "Präzisionsband und Metallfolie",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "Tongjun Metal Tech",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 1440,
+      "path": "/de/quality",
+      "status": 200,
+      "issues": [],
+      "lang": "de",
+      "title": "Qualität und Rückverfolgbarkeit",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "Tongjun Metal Tech",
+      "missingLoadedImage": 0
+    },
+    {
+      "width": 1440,
+      "path": "/de/rfq",
+      "status": 200,
+      "issues": [],
+      "lang": "de",
+      "title": "Technische Anfrage",
+      "overflow": 0,
+      "switchLinks": 5,
+      "japaneseBrand": "Tongjun Metal Tech",
+      "missingLoadedImage": 0
+    }
+  ],
+  "navigation_roundtrips": [
+    {
+      "width": 390,
+      "route": "heavy-plate",
+      "locale": "zh-CN",
+      "status": "PASS"
+    },
+    {
+      "width": 390,
+      "route": "heavy-plate",
+      "locale": "ko",
+      "status": "PASS"
+    },
+    {
+      "width": 390,
+      "route": "heavy-plate",
+      "locale": "ja",
+      "status": "PASS"
+    },
+    {
+      "width": 390,
+      "route": "heavy-plate",
+      "locale": "de",
+      "status": "PASS"
+    },
+    {
+      "width": 390,
+      "route": "rfq",
+      "locale": "zh-CN",
+      "status": "PASS"
+    },
+    {
+      "width": 390,
+      "route": "rfq",
+      "locale": "ko",
+      "status": "PASS"
+    },
+    {
+      "width": 390,
+      "route": "rfq",
+      "locale": "ja",
+      "status": "PASS"
+    },
+    {
+      "width": 390,
+      "route": "rfq",
+      "locale": "de",
+      "status": "PASS"
+    },
+    {
+      "width": 1440,
+      "route": "heavy-plate",
+      "locale": "zh-CN",
+      "status": "PASS"
+    },
+    {
+      "width": 1440,
+      "route": "heavy-plate",
+      "locale": "ko",
+      "status": "PASS"
+    },
+    {
+      "width": 1440,
+      "route": "heavy-plate",
+      "locale": "ja",
+      "status": "PASS"
+    },
+    {
+      "width": 1440,
+      "route": "heavy-plate",
+      "locale": "de",
+      "status": "PASS"
+    },
+    {
+      "width": 1440,
+      "route": "rfq",
+      "locale": "zh-CN",
+      "status": "PASS"
+    },
+    {
+      "width": 1440,
+      "route": "rfq",
+      "locale": "ko",
+      "status": "PASS"
+    },
+    {
+      "width": 1440,
+      "route": "rfq",
+      "locale": "ja",
+      "status": "PASS"
+    },
+    {
+      "width": 1440,
+      "route": "rfq",
+      "locale": "de",
+      "status": "PASS"
+    }
+  ],
+  "buyer_guide_catalog_sha256": "60cd32d2aae064d9c32be27b123ee0b71890558b0397b5dd10440d92140adec0",
+  "buyer_guides": [
+    {
+      "width": 390,
+      "locale": "en",
+      "path": "/heavy-plate",
+      "issues": []
+    },
+    {
+      "width": 390,
+      "locale": "en",
+      "path": "/nickel-alloys",
+      "issues": []
+    },
+    {
+      "width": 390,
+      "locale": "zh-CN",
+      "path": "/zh/heavy-plate",
+      "issues": []
+    },
+    {
+      "width": 390,
+      "locale": "zh-CN",
+      "path": "/zh/nickel-alloys",
+      "issues": []
+    },
+    {
+      "width": 390,
+      "locale": "ko",
+      "path": "/ko/heavy-plate",
+      "issues": []
+    },
+    {
+      "width": 390,
+      "locale": "ko",
+      "path": "/ko/nickel-alloys",
+      "issues": []
+    },
+    {
+      "width": 390,
+      "locale": "ja",
+      "path": "/ja/heavy-plate",
+      "issues": []
+    },
+    {
+      "width": 390,
+      "locale": "ja",
+      "path": "/ja/nickel-alloys",
+      "issues": []
+    },
+    {
+      "width": 390,
+      "locale": "de",
+      "path": "/de/heavy-plate",
+      "issues": []
+    },
+    {
+      "width": 390,
+      "locale": "de",
+      "path": "/de/nickel-alloys",
+      "issues": []
+    },
+    {
+      "width": 1440,
+      "locale": "en",
+      "path": "/heavy-plate",
+      "issues": []
+    },
+    {
+      "width": 1440,
+      "locale": "en",
+      "path": "/nickel-alloys",
+      "issues": []
+    },
+    {
+      "width": 1440,
+      "locale": "zh-CN",
+      "path": "/zh/heavy-plate",
+      "issues": []
+    },
+    {
+      "width": 1440,
+      "locale": "zh-CN",
+      "path": "/zh/nickel-alloys",
+      "issues": []
+    },
+    {
+      "width": 1440,
+      "locale": "ko",
+      "path": "/ko/heavy-plate",
+      "issues": []
+    },
+    {
+      "width": 1440,
+      "locale": "ko",
+      "path": "/ko/nickel-alloys",
+      "issues": []
+    },
+    {
+      "width": 1440,
+      "locale": "ja",
+      "path": "/ja/heavy-plate",
+      "issues": []
+    },
+    {
+      "width": 1440,
+      "locale": "ja",
+      "path": "/ja/nickel-alloys",
+      "issues": []
+    },
+    {
+      "width": 1440,
+      "locale": "de",
+      "path": "/de/heavy-plate",
+      "issues": []
+    },
+    {
+      "width": 1440,
+      "locale": "de",
+      "path": "/de/nickel-alloys",
+      "issues": []
+    }
+  ],
+  "screenshot_sha256": {
+    "ja-heavy-plate-1440.png": "ea102a34285be450ff9174721c431b263b50fa1273ab9f02e7bf17a637cf8aa2",
+    "ja-heavy-plate-390.png": "27f54265368f747e7ea3dd7df0e1e4198f60da637b67ff6b7ee96339d8d2fa25",
+    "ja-nickel-alloys-1440.png": "fb19a0be80f1f78af6394ba79e935e530da4d65c6ee5f44da5cdf37c22b58b93",
+    "ja-nickel-alloys-390.png": "01556f118e87fbc4650d10e725dac2701a671e2354ff4cf499f2fdc33b4c6a89"
+  }
+}
