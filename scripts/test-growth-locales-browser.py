@@ -58,7 +58,7 @@ with sync_playwright() as p:
                 page.locator('nav.tj-lang a[hreflang="'+lang+'"]').click()
                 page.wait_for_url(origin+'/'+prefix+s)
                 if s=='rfq':
-                    assert page.locator('a.tj-primary').get_attribute('href')=='/rfq'
+                    assert page.locator('a.tj-primary').get_attribute('href') == '/rfq?source=locale-' + prefix.rstrip('/')
                 page.locator('nav.tj-lang a[hreflang="en"]').click()
                 page.wait_for_url(origin+'/'+s)
                 hops.append(dict(width=width,route=s,locale=lang,status='PASS'))

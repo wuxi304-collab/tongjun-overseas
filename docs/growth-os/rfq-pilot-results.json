@@ -1,0 +1,40 @@
+{
+  "tested_at": "2026-12-14T05:07:46.886Z",
+  "status": "PASS",
+  "browser": "158.0.8127.0",
+  "synthetic": true,
+  "boundary": "Actual built website and browser submitting only to a loopback pilot; no SMTP, account, production DB, or actual SSW interface.",
+  "real_ssw_connection": "NOT_CONNECTED",
+  "tests": [
+    {
+      "name": "Japan locale -> existing web form -> local SQLite -> confirmation",
+      "status": "PASS"
+    },
+    {
+      "name": "8 parallel retries return the same lead; dedupe recorded",
+      "status": "PASS"
+    },
+    {
+      "name": "incomplete direct intake preserved as needs details; never guessed",
+      "status": "PASS"
+    },
+    {
+      "name": "different quantity creates a distinct review record",
+      "status": "PASS"
+    },
+    {
+      "name": "invalid contact/type, foreign origin, oversized body and honeypot do not insert",
+      "status": "PASS"
+    },
+    {
+      "name": "audit write failure rolls back candidate, retry creates exactly one",
+      "status": "PASS"
+    },
+    {
+      "name": "on-disk readback and least-privilege file mode",
+      "status": "PASS"
+    }
+  ],
+  "lead_rows": 4,
+  "duplicate_attempts": 8
+}

@@ -46,7 +46,7 @@ def render(code, idx):
     path=path_for(code,route)
     brand=esc(row['brand'])
     menu=''.join(f'<a href="{path_for(code, r)}"'+(' aria-current="page"' if j==idx else '')+f'>{esc(nav[j])}</a>' for j,r in enumerate(ROUTES))
-    ctalink = '/rfq' if route == 'rfq' else path_for(code,'rfq')
+    ctalink = f"/rfq?source=locale-{row['prefix']}" if route == 'rfq' else path_for(code,'rfq')
     cta = nav[8] if route == 'rfq' else nav[6]
     accord = ''.join(f'<li>{v}</li>' for v in checks)
     shortcuts = ''.join(

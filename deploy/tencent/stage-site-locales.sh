@@ -17,7 +17,7 @@ python3 "$src/scripts/build-site-locales.py" verify "$candidate"
 python3 "$src/scripts/growth-locale-gate.py" "$candidate"
 cmp "$baseline/assets/site.js" "$candidate/assets/site.js"
 grep -q 'mailto:ask2205@outlook.com' "$candidate/rfq.html"
-grep -q 'href="/rfq"' "$candidate/zh/rfq.html"
+grep -Fq 'class="tj-primary" href="/rfq?source=locale-zh"' "$candidate/zh/rfq.html"
 grep -q 'https://www.exoticalloycn.com/' "$candidate/robots.txt"
 for f in "$candidate"/*.html; do [[ -s "$f" ]]; done
 [[ "$(readlink -e "$site/current")" == "$baseline" ]]
