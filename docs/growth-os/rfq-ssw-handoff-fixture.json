@@ -1,0 +1,95 @@
+{
+  "real_ssw_import": "NOT_CONNECTED",
+  "provenance": "Complete record from real browser POST to the loopback pilot; incomplete variant from the isolation test API.",
+  "tests": [
+    "field mapping and missingness",
+    "same source identity stable",
+    "different identity distinct",
+    "non-fixture contact rejected",
+    "invalid pilot ID rejected",
+    "incorrect ready status rejected"
+  ],
+  "specimens": [
+    {
+      "schema": "tongjun.growth.rfq-review-fixture/1",
+      "synthetic": true,
+      "target": "SSW_ISOLATED_REVIEW_ONLY",
+      "source": {
+        "system": "tongjun-website-rfq-pilot",
+        "direction": "INBOUND_BUYER_RFQ",
+        "submission_id": "TJ-PILOT-20da5570-5b3f-42b4-a36e-9defb06122b3",
+        "received_at": "2026-12-14T05:11:52.531Z",
+        "entry_locale": "ja",
+        "form_locale": "en",
+        "attribution_verified": false,
+        "idempotency_key": "05a16092a288d777d00c8589191c02f3aa20955381242e4bcba98a46fe02c36a"
+      },
+      "status": "PENDING_REVIEW",
+      "missing_fields": [],
+      "fields": {
+        "company": "Synthetic Buyer",
+        "name": "Test Reviewer",
+        "email": "buyer@example.invalid",
+        "country": "Japan",
+        "grade": "UNS S32750",
+        "standard": "ASTM A240",
+        "form": null,
+        "size": "18 × 2000 × 6000 mm",
+        "condition": null,
+        "qty": "12 tonnes",
+        "application": "Synthetic heat exchanger procurement test",
+        "certificate": "EN 10204 3.1",
+        "origin": null,
+        "approval": null,
+        "notes": "Ultrasonic testing scope to be confirmed"
+      },
+      "approval": {
+        "human_required": true,
+        "consent_evidence": null
+      },
+      "execute": false
+    },
+    {
+      "schema": "tongjun.growth.rfq-review-fixture/1",
+      "synthetic": true,
+      "target": "SSW_ISOLATED_REVIEW_ONLY",
+      "source": {
+        "system": "tongjun-website-rfq-pilot",
+        "direction": "INBOUND_BUYER_RFQ",
+        "submission_id": "TJ-PILOT-8641ee66-0313-4a8e-b3ee-272465d52634",
+        "received_at": "2026-12-14T05:11:53.327Z",
+        "entry_locale": "ja",
+        "form_locale": "en",
+        "attribution_verified": false,
+        "idempotency_key": "559bf7dc3e9b14be5202f0043e7a669cd0a68f0061d29b22575b6c9c933e9a65"
+      },
+      "status": "NEEDS_DETAILS",
+      "missing_fields": [
+        "size",
+        "qty"
+      ],
+      "fields": {
+        "company": "Synthetic Buyer",
+        "name": "Test Reviewer",
+        "email": "buyer@example.invalid",
+        "country": "Japan",
+        "grade": "UNS S32750",
+        "standard": "ASTM A240",
+        "form": null,
+        "size": null,
+        "condition": null,
+        "qty": null,
+        "application": "Synthetic heat exchanger procurement test",
+        "certificate": "EN 10204 3.1",
+        "origin": null,
+        "approval": null,
+        "notes": "Ultrasonic testing scope to be confirmed"
+      },
+      "approval": {
+        "human_required": true,
+        "consent_evidence": null
+      },
+      "execute": false
+    }
+  ]
+}

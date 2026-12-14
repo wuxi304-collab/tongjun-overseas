@@ -1,5 +1,5 @@
 {
-  "tested_at": "2026-12-14T05:07:46.886Z",
+  "tested_at": "2026-12-14T05:11:53.339Z",
   "status": "PASS",
   "browser": "158.0.8127.0",
   "synthetic": true,
@@ -12,6 +12,10 @@
     },
     {
       "name": "8 parallel retries return the same lead; dedupe recorded",
+      "status": "PASS"
+    },
+    {
+      "name": "synthetic portable SSW review fixture checks; not imported",
       "status": "PASS"
     },
     {

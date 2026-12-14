@@ -6,6 +6,7 @@ const {readFileSync, realpathSync, rmSync, statSync, writeFileSync} = require('n
 const {extname, join} = require('node:path');
 const {DatabaseSync} = require('node:sqlite');
 const {makePilot} = require('./growth-rfq-pilot.cjs');
+const {capture} = require('./growth-rfq-handoff-fixture.cjs');
 
 async function main() {
   const artifact = realpathSync(process.argv[2]);
@@ -71,7 +72,11 @@ async function main() {
     let response=await send({...browser.post,qty:'', size:''});
     let result=await response.json();
     assert.equal(result.status,'NEEDS_DETAILS');
-    assert.deepEqual(lead(result.request_id).missing,['size','qty']);
+    const incomplete=lead(result.request_id);
+    assert.deepEqual(incomplete.missing,['size','qty']);
+    const handoff=capture(stored,incomplete,process.argv[4]);
+    assert.equal(handoff.tests.length,6);
+    pass('synthetic portable SSW review fixture checks; not imported');
     pass('incomplete direct intake preserved as needs details; never guessed');
     response=await send({...browser.post,qty:'13 tonnes'});
     result=await response.json();assert.equal(result.duplicate,false);assert.equal(count(),3);
