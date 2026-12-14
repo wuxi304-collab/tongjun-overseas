@@ -1,0 +1,5 @@
+# Five-language terminology refresh
+Candidate only. The 2205 guide points readers to Table 12 and the distinct S32205 footnote; no claim of dual compliance or any Tongjun stock. C-276 guidance keeps ASTM B575 / ASME SB-575 scoped to sheet, plate and strip, and prompts separate checks for bar/pipe/tube specifications.
+- [Outokumpu quarto plate programme, Table 12](https://www.outokumpu.com/-/media/files/products/flat-products/outokumpu-quarto-plate-product-and-dimension-program.pdf?modified=20240117070553&revision=bf8b3d87-93ff-4896-a5a3-8646eaf8c4ab#page=7)
+- [Haynes C-276 product specifications](https://haynesintl.com/en/alloys/alloy-portfolio/corrosion-resistant-alloys/hastelloy-c-276/)
+- Built from an isolated copy of the preserved full baseline. Static gate: 35 pages; 13 deliberately broken variants rejected. Chromium on 390px and 1440px viewports: 70 page loads, 16 language round trips, 20 buyer-card checks, zero failures. RFQ page, RFQ script and both sitemaps byte-identical to previous candidate. Human native-language sign-off and production deployment not performed.
