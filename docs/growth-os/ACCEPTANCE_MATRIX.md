@@ -8,7 +8,7 @@
 | G3 | PARTIAL | Locale metadata checks; visual and terminology acceptance separate |
 | G4 | BLOCKED | Official organization/member authorization not verified |
 | G5 | PARTIAL | Pilot query set; real answer capture NOT TESTED |
-| G6 | NOT TESTED | No RFQ submission or CRM write |
+| G6 | PARTIAL | [Isolated browser RFQ and review intake](RFQ_PILOT.md) passed; actual SSW receiving interface not connected, no production form or CRM write |
 | G7 | PARTIAL | Read-only boundaries; full dependency audit not complete |
 | G8 | NOT TESTED | No comparative CWV or application performance |
 | G9 | NOT TESTED | No recovery rehearsal |
