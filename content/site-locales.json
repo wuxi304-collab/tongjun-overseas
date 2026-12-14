@@ -17,7 +17,7 @@
       "切换语言",
       "跳转到正文",
       "采购核对清单",
-      "查看技术原文（英文）"
+      "查看对应英文页面"
     ],
     "pages": [
       [
@@ -36,14 +36,14 @@
       ],
       [
         "不锈钢厚板与超宽板采购",
-        "面向压力设备、化工和能源项目，联合核对厚度、宽度、热处理、矫平和检测要求。",
+        "面向压力设备、化工和能源项目，按订单核对厚度、宽度、交货状态、板形和检验要求。",
         "提交厚×宽×长、公差与数量",
         "区分原板、定尺和按图下料；注明交货状态",
-        "按实际产线确认制造可行性，明确 UT 等级和验收文件"
+        "确认实际产线能否生产；如需超声波检测（UT），注明执行标准、验收等级及所需文件"
       ],
       [
         "镍基与耐蚀合金采购",
-        "625、825、C-22、C-276 等材料须同时核查产品形态、交货状态与适用标准，不能只按 UNS 牌号报价。",
+        "Alloy 625、Alloy 825、C-22、C-276 等合金，须按产品形态、交货状态和适用标准核对供应条件；仅凭 UNS 编号不能确定产品标准。",
         "分别列明板、带、棒或锻件的产品标准",
         "注明热处理、使用环境和产地要求",
         "按订单核对制造方、质保书和补充检验"
@@ -57,8 +57,8 @@
       ],
       [
         "质量文件与材料追溯",
-        "从询价到交货，将产品标准、制造来源、加工环节和检验证据对应到同一炉批。",
-        "核对炉号、批号和材料质保书",
+        "从询价到交货，按交付明细核对材料标识、制造来源和检验文件，并保留加工环节的追溯关系。",
+        "逐项核对炉号或批号（按适用要求）、现品标识和材料质保书",
         "按订单明确 PMI、UT 或第三方检验",
         "制造方出具制造证明，同钧协调资料，买方负责最终批准"
       ],
@@ -66,7 +66,7 @@
         "提交采购询价",
         "请提供完整规格和验收要求。同钧先核对可供路径和待确认项，不在未经核验的情况下承诺价格、交期或库存。",
         "牌号、执行标准、产品形态、尺寸和数量",
-        "交货状态、用途、产地限制和目标交期",
+        "交货状态、用途、产地限制及希望交期",
         "图纸及适用的检验、质保或验收要求"
       ]
     ]
@@ -89,7 +89,7 @@
       "언어 선택",
       "본문으로 건너뛰기",
       "구매 확인 사항",
-      "영문 기술 자료"
+      "같은 페이지를 영어로 보기"
     ],
     "pages": [
       [
@@ -109,9 +109,9 @@
       [
         "스테인리스 후판·광폭 판재",
         "압력기기와 플랜트용 비표준 판재의 강종, 치수, 열처리, 검사 조건을 함께 검토합니다.",
-        "두께·폭·길이와 공차를 명시",
-        "용체화 열처리, 평탄도, 절단 상태를 구분",
-        "초음파 탐상(UT)과 소재 증명서 요건을 확인"
+        "두께·폭·길이, 수량 및 치수 공차를 명시",
+        "납품 상태, 평탄도와 절단·가공 조건을 구분",
+        "UT가 필요한 경우 적용 규격·합격 등급 및 검사 문서를 명시"
       ],
       [
         "니켈 합금·내식 합금",
@@ -130,7 +130,7 @@
       [
         "품질 문서·소재 추적성",
         "견적부터 납품까지 규격, 소재 식별 정보, 공정 이력, 검사 문서가 같은 소재를 가리키는지 확인합니다.",
-        "제조사 및 용해 번호·로트 번호 확인",
+        "현품 표시와 소재 증명서의 용해번호 또는 로트번호를 대조",
         "소재 증명서(MTC), UT, PMI는 주문별 검토",
         "제조·보관·가공·조달 역할과 최종 승인 구분"
       ],
@@ -138,7 +138,7 @@
         "기술 견적 문의",
         "강종과 적용 규격, 사용 조건을 함께 알려주시면 가능한 공급 경로와 추가 확인 사항을 검토할 수 있습니다.",
         "강종·규격·제품 형태·치수·수량",
-        "납품 상태·사용 환경·원산지 제한",
+        "납품 상태·사용 환경·원산지 제한·희망 납기",
         "도면 및 검사 항목·성적서 요건"
       ]
     ]
@@ -161,7 +161,7 @@
       "言語の選択",
       "本文へ移動",
       "調達仕様の確認項目",
-      "技術資料（英語）"
+      "同じページを英語で見る"
     ],
     "pages": [
       [
@@ -173,7 +173,7 @@
       ],
       [
         "トンジュン金属について",
-        "中国・江蘇省無錫市を拠点に、購入者と製造元・在庫業者・加工先との調整を行い、案件ごとの調達条件を明確にします。",
+        "中国・江蘇省無錫市を拠点に、購入者と製造元・在庫業者・加工先との調整を行い、案件ごとの調達条件を整理します。",
         "材料と適用規格のすり合わせ",
         "製造元・加工先への仕様確認",
         "製造証明は製造元、最終承認は購入者"
@@ -183,11 +183,11 @@
         "材質、板厚、板幅、長さをもとに、母材の製造可否と切断・加工条件を分けて確認します。",
         "規格・鋼種・納入状態を指定",
         "板厚×板幅×長さ、枚数および寸法公差",
-        "表面状態・超音波探傷試験・検査書類の要否"
+        "超音波探傷試験（UT）が必要な場合は、適用規格・合否判定レベル・検査書類を明記"
       ],
       [
         "ニッケル合金の調達",
-        "625、825、C-22、C-276 などは、使用環境と製品形状に応じて、正式な合金名称、適用規格、納入状態を確認します。",
+        "Alloy 625、Alloy 825、C-22、C-276 などは、使用環境と製品形状に応じて、合金の正式名称、適用規格、納入状態を確認します。",
         "合金名・UNS番号と適用規格",
         "板・帯・棒・鍛造品の区分と必要数量",
         "使用環境、原産地、検査・証明書の要件"
@@ -196,14 +196,14 @@
         "精密帯鋼・箔",
         "精密帯鋼・箔の調達では、公称寸法だけでなく、成形や組立に影響する特性も確認します。",
         "板厚・幅とそれぞれの公差",
-        "調質、強度、表面仕上げおよびエッジ",
+        "調質、強度、表面仕上げ、端面形状およびバリ",
         "コイル重量・巻き方向・継ぎ目の許否"
       ],
       [
         "品質・トレーサビリティ",
         "見積前に必要な試験と書類を整理し、供給元が提示できる記録を案件ごとに確認します。",
         "材料証明書の様式・記載項目",
-        "ヒート番号と現品表示・出荷書類の照合条件",
+        "ヒート番号またはロット番号を、現品表示・検査書類と照合",
         "追加試験や立会検査の要否"
       ],
       [
@@ -211,7 +211,7 @@
         "図面や仕様書があれば、規格・寸法・検査条件を添えてお送りください。不明な項目は未定のままご相談いただけます。",
         "鋼種・適用規格・納入状態と用途",
         "寸法・数量・公差・加工の有無",
-        "必要書類・検査条件・納入先・希望納期"
+        "必要書類・検査条件・原産地の制約・納入先・希望納期"
       ]
     ]
   },
@@ -233,7 +233,7 @@
       "Sprache wählen",
       "Zum Inhalt",
       "Angaben für Ihre Beschaffung",
-      "Technische Originalseite (Englisch)"
+      "Diese Seite auf Englisch"
     ],
     "pages": [
       [
@@ -245,7 +245,7 @@
       ],
       [
         "Über Tongjun Metal Tech",
-        "Tongjun Metal Tech ist die internationale Marke von Tongjun Metal Technology (Wuxi) Co., Ltd. Wir koordinieren die Beschaffung und die Bewertung von Bezugsquellen, auch bei Sonderabmessungen.",
+        "Tongjun Metal Technology (Wuxi) Co., Ltd. koordiniert die Beschaffung und die Prüfung möglicher Bezugsquellen, auch bei Sonderabmessungen. Wir sind nicht das Herstellwerk.",
         "Sitz in Wuxi, Jiangsu, China",
         "Fertigungsnachweise stammen vom tatsächlichen Herstellwerk",
         "Die endgültige Freigabe liegt beim Käufer"
@@ -254,12 +254,12 @@
         "Grobblech und Bleche in Sonderbreiten",
         "Für Druckgeräte, Prozessanlagen und Energieprojekte prüfen wir Bezugsquellen für Grobblech und Sonderzuschnitte. Werkstoff, Format und Lieferzustand müssen auf derselben Fertigungsroute umsetzbar sein.",
         "Dicke, Breite, Länge, Toleranz und Endformat angeben",
-        "Lösungsglühen, Abschrecken und Richten nach Spezifikation prüfen",
-        "Ultraschallprüfung, Prüfstufe und Abnahmeunterlagen abstimmen"
+        "Lieferzustand, Ebenheit und Vorgaben für Zuschnitt oder Weiterverarbeitung angeben",
+        "Falls erforderlich: Prüfnorm, Abnahmekriterien und Unterlagen für die Ultraschallprüfung (UT) angeben"
       ],
       [
         "Nickel- und korrosionsbeständige Legierungen",
-        "Für Alloy 625, 825, C22 und C276 hängen mögliche Bezugsquellen von Produktform, Lieferzustand und Einsatzbedingungen ab. Die UNS-Nummer allein bestimmt keine Produktnorm.",
+        "Bei Alloy 625, Alloy 825, C-22 und C-276 hängen mögliche Bezugsquellen von Produktform, Lieferzustand und Einsatzbedingungen ab. Die UNS-Nummer allein bestimmt keine Produktnorm.",
         "Blech, Band, Stab und Schmiedeteile getrennt anfragen",
         "Geltende Produktnorm und geforderten Lieferzustand angeben",
         "Herstellwerk, Ursprung und Prüfungen separat bestätigen lassen"
@@ -274,16 +274,16 @@
       [
         "Qualität und Rückverfolgbarkeit",
         "Ein belastbarer Nachweis verbindet Werkstoffidentität, Produktnorm, Fertigung, Weiterverarbeitung und Prüfung mit der tatsächlichen Lieferung.",
-        "Schmelzen- oder Chargennummer über alle Übergaben erhalten",
+        "Schmelzen- oder Chargennummer mit Kennzeichnung und Prüfunterlagen der Lieferung abgleichen",
         "Prüfbescheinigung, PMI und Fremdprüfung nach Projektvorgabe klären",
         "Herstellernachweis, Bezugsweg und Freigabe getrennt dokumentieren"
       ],
       [
-        "Technische Anfrage und Angebot",
+        "Technische Anfrage",
         "Senden Sie die Spezifikation, damit wir Bezugsweg, technische Machbarkeit und erforderliche Nachweise vor einem Angebot einordnen können.",
         "Werkstoff, Produktnorm und Produktform nennen",
         "Abmessungen, Toleranzen, Lieferzustand, Menge und Einsatz angeben",
-        "Prüfungen, Bescheinigungen und Vorgaben zu Ursprung oder Herstellwerk ergänzen"
+        "Prüfungen, Bescheinigungen, gewünschte Lieferfrist und Vorgaben zu Ursprung oder Herstellwerk ergänzen"
       ]
     ]
   }

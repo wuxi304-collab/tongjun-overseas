@@ -68,7 +68,7 @@ def render(code, idx):
 <div class="tj-actions"><a class="tj-primary" href="{ctalink}">{esc(cta)}</a><a href="mailto:ask2205@outlook.com">{esc(nav[7])}</a></div></div></section>
 <section class="tj-wrap tj-section"><h2>{esc(nav[13])}</h2><ol class="tj-checks">{accord}</ol>
 {f'<div class="tj-cards">{shortcuts}</div>' if shortcuts else ''}
-<a class="tj-original" href="{path_for('en',route)}" lang="{code}">{esc(nav[14])}</a></section></main>
+<a class="tj-original" href="{path_for('en',route)}" hreflang="en">{esc(nav[14])}</a></section></main>
 <footer><div class="tj-wrap tj-bottom"><span>Tongjun Metal Technology (Wuxi) Co., Ltd.</span><a href="/privacy">{esc(nav[9])}</a><a href="/terms">{esc(nav[10])}</a></div></footer>
 </body></html>
 '''
