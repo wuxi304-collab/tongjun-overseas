@@ -38,6 +38,11 @@ def render(code, idx):
     nav=row['labels']
     esc=html.escape
     title, lead, *checks=map(esc,row['pages'][idx])
+    heading = title
+    if code == 'ja' and idx == 0:
+        first, separator, second = title.partition('\u30fb')
+        if separator:
+            heading = f'<span class="tj-title-ja-line">{first}{separator}</span><span class="tj-title-ja-line">{second}</span>'
     path=path_for(code,route)
     brand=esc(row['brand'])
     menu=''.join(f'<a href="{path_for(code, r)}"'+(' aria-current="page"' if j==idx else '')+f'>{esc(nav[j])}</a>' for j,r in enumerate(ROUTES))
@@ -59,7 +64,7 @@ def render(code, idx):
 <a class="tj-skip" href="#main">{esc(nav[12])}</a>
 <header><div class="tj-wrap tj-bar"><a class="tj-brand" href="{path_for(code,'')}"><img src="/assets/tongjun-logo.svg" alt="" width="30" height="30">{brand}</a>{links(code,route,nav[11])}</div>
 <nav class="tj-wrap tj-menu" aria-label="{esc(nav[0])}">{menu}</nav></header>
-<main id="main"><section class="tj-hero">{photo}<div class="tj-wrap tj-copy"><p class="tj-kicker">TONGJUN SPECIAL METALS / {idx+1:02}</p><h1>{title}</h1><p class="tj-lead">{lead}</p>
+<main id="main"><section class="tj-hero">{photo}<div class="tj-wrap tj-copy"><p class="tj-kicker">TONGJUN SPECIAL METALS / {idx+1:02}</p><h1>{heading}</h1><p class="tj-lead">{lead}</p>
 <div class="tj-actions"><a class="tj-primary" href="{ctalink}">{esc(cta)}</a><a href="mailto:ask2205@outlook.com">{esc(nav[7])}</a></div></div></section>
 <section class="tj-wrap tj-section"><h2>{esc(nav[13])}</h2><ol class="tj-checks">{accord}</ol>
 {f'<div class="tj-cards">{shortcuts}</div>' if shortcuts else ''}
