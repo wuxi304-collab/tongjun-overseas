@@ -1,0 +1,59 @@
+{
+  "observed_window": "2026-12-14T12:45:08+08:00",
+  "target": "exoticalloycn.com",
+  "method": "HEAD",
+  "resolved_ipv4": "122.51.221.165",
+  "scope": "Provider-labelled same-time paired ports; no destination system observation",
+  "records": [
+    {
+      "city": "Shenzhen",
+      "asn": 37963,
+      "scheme": "HTTP",
+      "port": 80,
+      "measurement": "https://api.globalping.io/v1/measurements/25akklhCbM5KoG4KR00021gKb",
+      "status": 308,
+      "location": "https://exoticalloycn.com/",
+      "tls": null,
+      "error": null
+    },
+    {
+      "city": "Los Angeles",
+      "asn": 36352,
+      "scheme": "HTTP",
+      "port": 80,
+      "measurement": "https://api.globalping.io/v1/measurements/2HkUY3OAAkqbjVUZn00021gKb",
+      "status": 308,
+      "location": "https://exoticalloycn.com/",
+      "tls": null,
+      "error": null
+    },
+    {
+      "city": "Shenzhen",
+      "asn": 37963,
+      "scheme": "HTTPS",
+      "port": 443,
+      "measurement": "https://api.globalping.io/v1/measurements/2JVVBPYecQTetFnHD00021gKb",
+      "status": 200,
+      "location": null,
+      "tls": {
+        "authorized": true,
+        "protocol": "TLSv1.3",
+        "issuer": "Let's Encrypt YE2",
+        "valid_until": "2027-03-14T01:46:20Z"
+      },
+      "error": null
+    },
+    {
+      "city": "Los Angeles",
+      "asn": 36352,
+      "scheme": "HTTPS",
+      "port": 443,
+      "measurement": "https://api.globalping.io/v1/measurements/28nzdfwm9wUVzWiq000021gKb",
+      "status": null,
+      "location": null,
+      "tls": null,
+      "error": "read ECONNRESET; no certificate or HTTP status"
+    }
+  ],
+  "conclusion": "Both port 80 paths redirect directly to the expected HTTPS site, not to an ICP reminder. The Los Angeles port 443 path returns no certificate or HTTP response. This does not identify the party sending the reset or exclude intermittent ICP interference elsewhere."
+}
